@@ -11,7 +11,6 @@ android {
         applicationId = "cl.rodrigo.autolauncher"
         minSdk = 21
         // Solo ARM (la radio es ARM): evita sumar librerías de x86 al APK
-        ndk { abiFilters += listOf("armeabi-v7a", "arm64-v8a") }
         targetSdk = 34
         val run = System.getenv("GITHUB_RUN_NUMBER")?.toIntOrNull() ?: 1
         versionCode = run
