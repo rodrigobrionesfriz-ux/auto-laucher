@@ -4,15 +4,13 @@ set -x
 PKG=cl.rodrigo.autolauncher
 OUT=capturas
 mkdir -p $OUT
-adb shell wm size 1024x600
 adb shell wm density 160
 adb shell settings put global window_animation_scale 0
 adb shell settings put global transition_animation_scale 0
 adb shell settings put global animator_duration_scale 0
 adb shell settings put global policy_control immersive.full=*
 adb shell cmd uimode night no
-# Hora y zona de Chile
-adb shell setprop persist.sys.timezone America/Santiago
+adb logcat -c
 adb install -r -g app/build/outputs/apk/debug/app-debug.apk
 for p in ACCESS_FINE_LOCATION ACCESS_COARSE_LOCATION READ_CONTACTS RECORD_AUDIO; do
   adb shell pm grant $PKG android.permission.$p
@@ -76,9 +74,10 @@ home; sleep 20
 adb shell am start -n $PKG/.WeatherActivity
 shot 08_clima 20
 adb shell input keyevent KEYCODE_BACK
-adb shell am start -n $PKG/.AppsActivity
-shot 09_aplicaciones 10
 
 kill $GPS 2>/dev/null
+adb logcat -d -b crash > $OUT/crash.txt
+adb logcat -d | grep -i -E 'maplibre|FATAL|AndroidRuntime|autolauncher' | tail -300 > $OUT/log.txt
+adb shell wm size; adb shell wm density
 ls -la $OUT
 exit 0

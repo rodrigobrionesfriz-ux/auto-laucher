@@ -35,7 +35,7 @@ jobs:
           arch: x86_64
           ram-size: 3072M
           disable-animations: true
-          emulator-options: -no-snapshot-save -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim
+          emulator-options: -no-snapshot-save -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -skin 1024x600 -timezone America/Santiago
           script: bash .github/capturas/shots.sh
       - name: Guardar capturas en el repo
         run: |
