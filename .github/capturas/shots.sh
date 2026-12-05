@@ -11,6 +11,9 @@ adb shell settings put global animator_duration_scale 0
 adb shell settings put global policy_control immersive.full=*
 adb shell cmd uimode night no
 adb logcat -c
+# Esperar internet en el emulador
+for i in $(seq 1 30); do adb shell ping -c 1 -W 2 tile.openfreemap.org >/dev/null 2>&1 && break; sleep 3; done
+adb shell ping -c 1 -W 2 api.open-meteo.com
 adb install -r -g app/build/outputs/apk/debug/app-debug.apk
 for p in ACCESS_FINE_LOCATION ACCESS_COARSE_LOCATION READ_CONTACTS RECORD_AUDIO; do
   adb shell pm grant $PKG android.permission.$p
@@ -37,7 +40,7 @@ prefs() {  # $1 = líneas XML
 <map>
     <string name="night_mode">day</string>
     <long name="update_checked" value="9999999999999" />
-    <boolean name="greeted_demo" value="true" />
+    <string name="greet_name">Rodrigo</string>
 $1
 </map>
 XML
@@ -62,17 +65,17 @@ home; shot 03_cockpit_aurora
 prefs '<boolean name="cockpit" value="true" /><string name="theme">graphite</string>'
 home; shot 04_cockpit_grafito
 prefs '<boolean name="cockpit" value="true" /><boolean name="modern" value="true" /><string name="theme">light</string>'
-home; shot 05_moderno_claro 50
+home; shot 05_moderno_claro 70
 prefs '<boolean name="cockpit" value="true" /><boolean name="modern" value="true" /><string name="theme">dark</string>'
-home; shot 06_moderno_oscuro 50
+home; shot 06_moderno_oscuro 70
 prefs '<boolean name="cockpit" value="true" /><boolean name="neon" value="true" /><string name="theme">dark</string>'
-home; shot 07_neon 50
+home; shot 07_neon 70
 
 # Pantallas secundarias (con el diseño Moderno claro de fondo)
 prefs '<boolean name="cockpit" value="true" /><boolean name="modern" value="true" /><string name="theme">light</string>'
 home; sleep 20
 adb shell am start -n $PKG/.WeatherActivity
-shot 08_clima 20
+shot 08_clima 30
 adb shell input keyevent KEYCODE_BACK
 
 kill $GPS 2>/dev/null
