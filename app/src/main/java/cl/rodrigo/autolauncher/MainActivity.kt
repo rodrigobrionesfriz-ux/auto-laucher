@@ -246,6 +246,7 @@ class MainActivity : Activity() {
         handler.removeCallbacks(ticker)
         handler.post(ticker)
         Updater.checkInBackground(this)
+        Counter.ping(this)
         if (showMap) mapPanel?.resume()
         if (vuBar != null) {
             if (hasAudioPermission()) audio.start()

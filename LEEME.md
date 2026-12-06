@@ -19,3 +19,10 @@ Launcher para radio Android 2 DIN (Unisoc SC7731E, Android 8.1, 1024x600).
 - Tocar un acceso de la barra lo abre. Mantenerlo presionado permite elegir otra app.
 - Tocar el clima fuerza una actualización.
 - Mantener presionada la tarjeta de música permite elegir la app de música.
+
+
+## Contador anónimo de instalaciones
+
+Para saber cuántas radios usan la app, cada instalación genera un número al azar
+y, una vez al día como máximo, lo envía junto con la versión de la app. No se envía
+nada más: ni nombre, ni ubicación, ni datos del auto ni del teléfono.
