@@ -12,6 +12,7 @@ import kotlin.math.sqrt
  * mientras haya música reproduciéndose.
  */
 class AudioLevel {
+    companion object { const val SPEC = 32 }
     private var vis: Visualizer? = null
     private var buf = ByteArray(0)
     private var smooth = 0f
@@ -28,6 +29,12 @@ class AudioLevel {
     private val bandPeak = floatArrayOf(0.3f, 0.3f, 0.3f, 0.3f)
     private var fft = ByteArray(0)
     private var realBands = false
+
+    /** Espectro en barras (0..1), de graves (0) a agudos (SPEC-1). */
+    val spectrum = FloatArray(SPEC)
+    private val rawSpec = FloatArray(SPEC)
+    private val specPeak = FloatArray(SPEC) { 0.3f }
+    private val jitter = FloatArray(SPEC)
 
     /** Tempo de la canción (de internet); se usa para el ritmo simulado. */
     var bpm = 118.0
@@ -93,6 +100,20 @@ class AudioLevel {
                 bandPeak[b] = maxOf(m, bandPeak[b] * 0.995f, 0.5f)
                 rawBands[b] = (m / bandPeak[b]).coerceIn(0f, 1f)
             }
+            // Barras con escala logarítmica (de ~40 Hz a ~16 kHz)
+            val lo = 1.0; val hi = n.toDouble()
+            for (i in 0 until SPEC) {
+                val a = (lo * Math.pow(hi / lo, i.toDouble() / SPEC)).toInt().coerceIn(1, n - 1)
+                val b = (lo * Math.pow(hi / lo, (i + 1).toDouble() / SPEC)).toInt().coerceIn(a + 1, n)
+                var e = 0.0
+                for (k in a until b) {
+                    val re = fft[2 * k].toDouble(); val im = fft[2 * k + 1].toDouble()
+                    e = maxOf(e, sqrt(re * re + im * im))
+                }
+                val m = e.toFloat()
+                specPeak[i] = maxOf(m, specPeak[i] * 0.996f, 0.6f)
+                rawSpec[i] = (m / specPeak[i]).coerceIn(0f, 1f)
+            }
             realBands = true
         } catch (e: Throwable) {}
     }
@@ -114,7 +135,7 @@ class AudioLevel {
 
     /** Llamar ~30 veces por segundo. playing = hay música sonando según el reproductor. */
     fun read(playing: Boolean): Float {
-        if (mode == "off") { smooth = 0f; bands.fill(0f); return 0f }
+        if (mode == "off") { smooth = 0f; bands.fill(0f); spectrum.fill(0f); return 0f }
         realBands = false
         val real = if (mode == "sim") null else readReal()
         if (real != null) {
@@ -134,6 +155,15 @@ class AudioLevel {
                 rawBands[1] = (0.25 + 0.45 * snare + 0.2 * sin(t * 3.1)).toFloat().coerceIn(0f, 1f)
                 rawBands[2] = (0.30 + 0.35 * snare + 0.25 * Math.random()).toFloat().coerceIn(0f, 1f)
                 rawBands[3] = (0.15 + 0.6 * hat + 0.15 * Math.random()).toFloat().coerceIn(0f, 1f)
+                for (i in 0 until SPEC) {
+                    val pos = i.toFloat() / (SPEC - 1) * 3f          // 0..3 entre bandas
+                    val b0 = pos.toInt().coerceAtMost(2); val f = pos - b0
+                    val base = rawBands[b0] * (1 - f) + rawBands[b0 + 1] * f
+                    jitter[i] = jitter[i] * 0.7f + (Math.random().toFloat() - 0.5f) * 0.3f
+                    // la música real tiene más energía en graves: se inclina un poco
+                    val tilt = 1f - 0.25f * i / SPEC
+                    rawSpec[i] = (base * tilt + jitter[i]).coerceIn(0.03f, 1f)
+                }
                 val wobble = 0.5 + 0.25 * sin(t * 7.3) + 0.15 * sin(t * 13.1)
                 (0.22 + 0.55 * kick + 0.25 * wobble * Math.random()).toFloat().coerceIn(0f, 1f)
             }
@@ -143,6 +173,11 @@ class AudioLevel {
         // subida rápida, bajada suave
         smooth = if (raw > smooth) smooth + (raw - smooth) * 0.6f else smooth + (raw - smooth) * 0.15f
         val live = simulated || (playing && realBands) || (realBands && raw > 0.02f)
+        for (i in 0 until SPEC) {
+            val target = if (live) rawSpec[i] else 0f
+            spectrum[i] = if (target > spectrum[i]) spectrum[i] + (target - spectrum[i]) * 0.65f
+                          else spectrum[i] + (target - spectrum[i]) * 0.16f
+        }
         for (b in 0 until 4) {
             val target = if (live) rawBands[b] else 0f
             bands[b] = if (target > bands[b]) bands[b] + (target - bands[b]) * 0.6f

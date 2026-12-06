@@ -66,7 +66,7 @@
                     android:textSize="18sp" />
             </LinearLayout>
 
-            <!-- Ondas de colores que siguen la música -->
+            <!-- Espectro de barras que sigue la música -->
             <FrameLayout
                 android:id="@+id/waveCard"
                 android:layout_width="0dp"
@@ -77,8 +77,8 @@
                 android:elevation="10dp"
                 android:tag="card">
 
-                <cl.rodrigo.autolauncher.WaveView
-                    android:id="@+id/waves"
+                <cl.rodrigo.autolauncher.SpectrumView
+                    android:id="@+id/spectrum"
                     android:layout_width="match_parent"
                     android:layout_height="match_parent" />
             </FrameLayout>
