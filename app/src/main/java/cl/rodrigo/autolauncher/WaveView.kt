@@ -76,7 +76,9 @@ class WaveView(ctx: Context, attrs: AttributeSet? = null) : View(ctx, attrs) {
         mid.color = if (day) 0x14000000 else 0x18FFFFFF
         c.drawLine(12f * d, cy, w - 12f * d, cy, mid)
 
-        val baseAmp = h * 0.40f * (0.10f + 0.90f * level)
+        // En reposo: ondas suaves que "respiran"; con música crecen hasta casi el borde
+        val breath = 0.85f + 0.15f * sin(phase * 0.45).toFloat()
+        val baseAmp = h * 0.42f * (0.34f * breath + 0.66f * level)
         val step = 3f * d
         for ((i, wv) in waves.withIndex()) {
             val sh = shaders.getOrPut(i) {
