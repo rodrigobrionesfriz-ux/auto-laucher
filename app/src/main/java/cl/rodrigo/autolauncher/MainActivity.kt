@@ -49,7 +49,7 @@ class MainActivity : Activity() {
             val lvl = audio.read(musicPlaying)
             vuBar?.level = lvl
             speaker?.let { if (it.visibility == View.VISIBLE) it.setLevel(lvl) }
-            waves?.setLevel(lvl)
+            waves?.let { it.setLevel(lvl); it.setBands(audio.bands) }
             handler.postDelayed(this, 33)
         }
     }
@@ -1363,6 +1363,8 @@ class MainActivity : Activity() {
         showArt(np.art ?: AlbumArt.get(np.artist, np.title!!) {
             runOnUiThread { refreshMusic() }
         })
+        // Tempo real de la canción para cuando la radio no deja leer el audio
+        audio.bpm = Bpm.get(np.artist, np.title!!) { runOnUiThread { refreshMusic() } } ?: 118.0
     }
 
     private fun showArt(bmp: android.graphics.Bitmap?) {

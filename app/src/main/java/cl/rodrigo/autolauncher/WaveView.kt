@@ -31,13 +31,15 @@ class WaveView(ctx: Context, attrs: AttributeSet? = null) : View(ctx, attrs) {
     private var lastT = SystemClock.uptimeMillis()
 
     // Cada onda: color inicial, color final, largo de onda relativo, velocidad, amplitud relativa
-    private class Wave(val c1: Int, val c2: Int, val k: Double, val speed: Double, val amp: Float, val offset: Double)
+    // band: 0 graves, 1 medios bajos, 2 medios altos, 3 agudos
+    private class Wave(val c1: Int, val c2: Int, val k: Double, val speed: Double, val amp: Float, val offset: Double, val band: Int)
     private val waves = listOf(
-        Wave(0xFF22D3EE.toInt(), 0xFF3B82F6.toInt(), 1.6, 1.00, 1.00f, 0.0),
-        Wave(0xFFA855F7.toInt(), 0xFFEC4899.toInt(), 2.3, -1.35, 0.82f, 1.7),
-        Wave(0xFF2BD99A.toInt(), 0xFF22D3EE.toInt(), 1.1, 0.70, 0.66f, 3.1),
-        Wave(0xFFFF8A3D.toInt(), 0xFFFACC15.toInt(), 2.9, 1.80, 0.50f, 4.4),
+        Wave(0xFF2BD99A.toInt(), 0xFF22D3EE.toInt(), 1.1, 0.70, 1.00f, 3.1, 0),   // graves: ancha y lenta
+        Wave(0xFF22D3EE.toInt(), 0xFF3B82F6.toInt(), 1.6, 1.00, 0.85f, 0.0, 1),
+        Wave(0xFFA855F7.toInt(), 0xFFEC4899.toInt(), 2.3, -1.35, 0.72f, 1.7, 2),
+        Wave(0xFFFF8A3D.toInt(), 0xFFFACC15.toInt(), 2.9, 1.80, 0.60f, 4.4, 3),  // agudos: corta y rápida
     )
+    private val bands = FloatArray(4)
     private val shaders = HashMap<Int, Shader>()
 
     private val fill = Paint(Paint.ANTI_ALIAS_FLAG).apply { style = Paint.Style.FILL }
@@ -48,6 +50,11 @@ class WaveView(ctx: Context, attrs: AttributeSet? = null) : View(ctx, attrs) {
     private val path = Path()
     private val clip = Path()
     private val rect = RectF()
+
+    /** Energía por banda (0..1) desde AudioLevel.bands. */
+    fun setBands(b: FloatArray) {
+        for (i in 0 until 4) bands[i] = b.getOrElse(i) { 0f }.coerceIn(0f, 1f)
+    }
 
     fun setLevel(v: Float) {
         // Sube rápido, baja despacio
@@ -76,15 +83,16 @@ class WaveView(ctx: Context, attrs: AttributeSet? = null) : View(ctx, attrs) {
         mid.color = if (day) 0x14000000 else 0x18FFFFFF
         c.drawLine(12f * d, cy, w - 12f * d, cy, mid)
 
-        // En reposo: ondas suaves que "respiran"; con música crecen hasta casi el borde
+        // Sin música: ondas bajas que "respiran"; con música cada onda sigue su banda
         val breath = 0.85f + 0.15f * sin(phase * 0.45).toFloat()
-        val baseAmp = h * 0.42f * (0.34f * breath + 0.66f * level)
+        val idle = 0.16f * breath * (1f - level).coerceIn(0.3f, 1f)
+        val full = h * 0.44f
         val step = 3f * d
         for ((i, wv) in waves.withIndex()) {
             val sh = shaders.getOrPut(i) {
                 LinearGradient(0f, 0f, w, 0f, wv.c1, wv.c2, Shader.TileMode.CLAMP)
             }
-            val amp = baseAmp * wv.amp
+            val amp = full * wv.amp * (idle + 0.84f * bands[wv.band])
             path.reset()
             // Borde superior de la onda
             path.moveTo(0f, cy - y(0f, w, wv, amp))
