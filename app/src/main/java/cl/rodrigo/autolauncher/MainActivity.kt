@@ -43,11 +43,13 @@ class MainActivity : Activity() {
     private val audio = AudioLevel()
     private var musicPlaying = false
     private var speaker: SpeakerView? = null
+    private var waves: WaveView? = null
     private val vuTicker = object : Runnable {
         override fun run() {
             val lvl = audio.read(musicPlaying)
             vuBar?.level = lvl
             speaker?.let { if (it.visibility == View.VISIBLE) it.setLevel(lvl) }
+            waves?.setLevel(lvl)
             handler.postDelayed(this, 33)
         }
     }
@@ -126,6 +128,7 @@ class MainActivity : Activity() {
         if (cockpit) setupCallPanel()
         speedBar = findViewById(R.id.speedBar)
         vuBar = findViewById<LedBar>(R.id.vuBar)?.apply { vu = true }
+        waves = findViewById(R.id.waves)
         audio.mode = Prefs.vuMode(this)
         speedBar?.limit = Prefs.speedLimit(this)
         tach = findViewById(R.id.tach)
@@ -1070,6 +1073,7 @@ class MainActivity : Activity() {
             if (auroraF) Color.parseColor("#DDE3F0") else cDim)
         // Tarjeta del reloj (sigue el color de la tarjeta, no del fondo)
         findViewById<AnalogClockView>(R.id.analog)?.day = dayTheme
+        waves?.day = dayTheme || auroraF
         updateModeButtons()
     }
 
