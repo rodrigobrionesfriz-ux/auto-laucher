@@ -43,13 +43,13 @@ class MainActivity : Activity() {
     private val audio = AudioLevel()
     private var musicPlaying = false
     private var speaker: SpeakerView? = null
-    private var waves: WaveView? = null
+    private var spectrum: SpectrumView? = null
     private val vuTicker = object : Runnable {
         override fun run() {
             val lvl = audio.read(musicPlaying)
             vuBar?.level = lvl
             speaker?.let { if (it.visibility == View.VISIBLE) it.setLevel(lvl) }
-            waves?.setLevel(lvl)
+            spectrum?.setSpectrum(audio.spectrum)
             handler.postDelayed(this, 33)
         }
     }
@@ -128,7 +128,7 @@ class MainActivity : Activity() {
         if (cockpit) setupCallPanel()
         speedBar = findViewById(R.id.speedBar)
         vuBar = findViewById<LedBar>(R.id.vuBar)?.apply { vu = true }
-        waves = findViewById(R.id.waves)
+        spectrum = findViewById(R.id.spectrum)
         audio.mode = Prefs.vuMode(this)
         speedBar?.limit = Prefs.speedLimit(this)
         tach = findViewById(R.id.tach)
@@ -1073,7 +1073,7 @@ class MainActivity : Activity() {
             if (auroraF) Color.parseColor("#DDE3F0") else cDim)
         // Tarjeta del reloj (sigue el color de la tarjeta, no del fondo)
         findViewById<AnalogClockView>(R.id.analog)?.day = dayTheme
-        waves?.day = dayTheme || auroraF
+        spectrum?.day = dayTheme || auroraF
         updateModeButtons()
     }
 
@@ -1363,6 +1363,8 @@ class MainActivity : Activity() {
         showArt(np.art ?: AlbumArt.get(np.artist, np.title!!) {
             runOnUiThread { refreshMusic() }
         })
+        // Tempo real de la canción para cuando la radio no deja leer el audio
+        audio.bpm = Bpm.get(np.artist, np.title!!) { runOnUiThread { refreshMusic() } } ?: 118.0
     }
 
     private fun showArt(bmp: android.graphics.Bitmap?) {

@@ -39,6 +39,7 @@ prefs() {  # $1 = líneas XML
 <?xml version='1.0' encoding='utf-8' standalone='yes' ?>
 <map>
     <string name="night_mode">day</string>
+    <string name="vu_mode">sim</string>
     <long name="update_checked" value="9999999999999" />
     <string name="greet_name">Rodrigo</string>
 $1
