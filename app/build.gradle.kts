@@ -18,20 +18,23 @@ android {
         versionName = "1.0.$run"
     }
 
-    // Llave fija: todas las versiones se firman igual, así Android permite actualizar encima
+    // Llave fija: todas las versiones se firman igual, así Android permite actualizar encima.
+    // La llave va cifrada en el repo (release.jks.enc); GitHub la descifra con el secreto
+    // KEYSTORE_PASSWORD. Sin ese secreto (compilando en otro equipo) se firma con la llave de pruebas.
+    val ksPass: String? = System.getenv("KEYSTORE_PASSWORD")?.takeIf { it.isNotBlank() }
     signingConfigs {
         create("fija") {
             storeFile = file("release.jks")
-            storePassword = "bca65fb681afa88afdafd74fab088cc5"
+            storePassword = ksPass
             keyAlias = "autolauncher"
-            keyPassword = "bca65fb681afa88afdafd74fab088cc5"
+            keyPassword = ksPass
         }
     }
 
     buildTypes {
         release {
             isMinifyEnabled = false
-            signingConfig = signingConfigs.getByName("fija")
+            signingConfig = signingConfigs.getByName(if (ksPass != null) "fija" else "debug")
         }
     }
     compileOptions {

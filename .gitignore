@@ -4,3 +4,6 @@ app/build/
 local.properties
 .idea/
 *.iml
+
+# Llave de firma descifrada (solo existe durante la compilación)
+app/release.jks
