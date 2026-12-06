@@ -56,28 +56,10 @@ shot() {  # $1 = nombre, $2 = espera
 
 home() { adb shell am start -n $PKG/.MainActivity; }
 
-prefs '<boolean name="cockpit" value="false" /><string name="theme">dark</string>'
-home; shot 01_clasico 45
-prefs '<boolean name="cockpit" value="true" /><string name="theme">dark</string>'
-home; shot 02_cockpit_oscuro
-prefs '<boolean name="cockpit" value="true" /><string name="theme">aurora</string>'
-home; shot 03_cockpit_aurora
-prefs '<boolean name="cockpit" value="true" /><string name="theme">graphite</string>'
-home; shot 04_cockpit_grafito
 prefs '<boolean name="cockpit" value="true" /><boolean name="modern" value="true" /><string name="theme">light</string>'
 home; shot 05_moderno_claro 70
 prefs '<boolean name="cockpit" value="true" /><boolean name="modern" value="true" /><string name="theme">dark</string>'
 home; shot 06_moderno_oscuro 70
-prefs '<boolean name="cockpit" value="true" /><boolean name="neon" value="true" /><string name="theme">dark</string>'
-home; shot 07_neon 70
-
-# Pantallas secundarias (con el diseño Moderno claro de fondo)
-prefs '<boolean name="cockpit" value="true" /><boolean name="modern" value="true" /><string name="theme">light</string>'
-home; sleep 20
-adb shell am start -n $PKG/.WeatherActivity
-shot 08_clima 30
-adb shell input keyevent KEYCODE_BACK
-
 kill $GPS 2>/dev/null
 adb logcat -d -b crash > $OUT/crash.txt
 adb logcat -d | grep -i -E 'maplibre|FATAL|AndroidRuntime|autolauncher' | tail -300 > $OUT/log.txt

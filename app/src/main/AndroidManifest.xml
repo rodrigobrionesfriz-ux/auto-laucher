@@ -42,8 +42,8 @@
 
         <activity
             android:name=".AppsActivity"
-            android:exported="true"
             android:configChanges="orientation|screenSize|keyboardHidden"
+            android:exported="true"
             android:screenOrientation="landscape" />
 
         <activity

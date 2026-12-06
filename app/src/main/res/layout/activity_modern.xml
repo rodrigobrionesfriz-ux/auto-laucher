@@ -38,9 +38,8 @@
             android:orientation="horizontal">
 
             <LinearLayout
-                android:layout_width="0dp"
+                android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:layout_weight="1"
                 android:orientation="vertical">
 
                 <TextView
@@ -66,6 +65,23 @@
                     android:textColor="@color/text_dim"
                     android:textSize="18sp" />
             </LinearLayout>
+
+            <!-- Ondas de colores que siguen la música -->
+            <FrameLayout
+                android:id="@+id/waveCard"
+                android:layout_width="0dp"
+                android:layout_height="58dp"
+                android:layout_marginStart="22dp"
+                android:layout_marginEnd="14dp"
+                android:layout_weight="1"
+                android:elevation="10dp"
+                android:tag="card">
+
+                <cl.rodrigo.autolauncher.WaveView
+                    android:id="@+id/waves"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent" />
+            </FrameLayout>
 
             <ImageButton
                 android:id="@+id/btnApps"
