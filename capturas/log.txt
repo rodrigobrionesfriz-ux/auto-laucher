@@ -1,300 +1,300 @@
-12-06 16:16:02.115  3222  3236 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{8049e40 com.android.contacts/10120} BLOCKED
-12-06 16:16:02.115  3222  3236 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{77ec059 com.android.chrome/10130} BLOCKED
-12-06 16:16:02.115  3222  3236 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{7af1179 com.android.camera2/10133} BLOCKED
-12-06 16:16:02.117  3222  3236 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{6ebf95e com.google.android.googlequicksearchbox/10123} BLOCKED
-12-06 16:16:02.117  3222  3236 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{6ebf95e com.google.android.googlequicksearchbox/10123} BLOCKED
-12-06 16:16:02.117  3222  3236 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{a6836fc com.google.android.documentsui/10092} BLOCKED
-12-06 16:16:02.117  3222  3236 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{52f0e12 com.google.android.youtube/10147} BLOCKED
-12-06 16:16:02.117  3222  3236 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{bf9a8f6 com.google.android.videos/10141} BLOCKED
-12-06 16:16:02.117  3222  3236 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{f64c8ca com.google.android.gm/10135} BLOCKED
-12-06 16:16:02.117  3222  3236 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{bbf0b1f com.google.android.deskclock/10128} BLOCKED
-12-06 16:16:02.117  3222  3236 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{9eb57e5 com.google.android.calendar/10146} BLOCKED
-12-06 16:16:02.117  3222  3236 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{1595fc4 com.google.android.apps.youtube.music/10140} BLOCKED
-12-06 16:16:02.117  3222  3236 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{62aabef com.google.android.apps.photos/10134} BLOCKED
-12-06 16:16:02.117  3222  3236 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{bd61409 com.google.android.apps.messaging/10145} BLOCKED
-12-06 16:16:02.117  3222  3236 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{1549744 com.google.android.apps.maps/10136} BLOCKED
-12-06 16:16:02.117  3222  3236 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{83e2246 com.google.android.apps.docs/10137} BLOCKED
-12-06 16:16:02.117  3222  3236 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{d69341e com.android.dialer/10119} BLOCKED
-12-06 16:16:02.117  3222  3236 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{8049e40 com.android.contacts/10120} BLOCKED
-12-06 16:16:02.117  3222  3236 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{77ec059 com.android.chrome/10130} BLOCKED
-12-06 16:16:02.117  3222  3236 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{7af1179 com.android.camera2/10133} BLOCKED
-12-06 16:16:02.121  3222  3236 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{6ebf95e com.google.android.googlequicksearchbox/10123} BLOCKED
-12-06 16:16:02.121  3222  3236 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{6ebf95e com.google.android.googlequicksearchbox/10123} BLOCKED
-12-06 16:16:02.121  3222  3236 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{a6836fc com.google.android.documentsui/10092} BLOCKED
-12-06 16:16:02.121  3222  3236 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{52f0e12 com.google.android.youtube/10147} BLOCKED
-12-06 16:16:02.121  3222  3236 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{bf9a8f6 com.google.android.videos/10141} BLOCKED
-12-06 16:16:02.121  3222  3236 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{f64c8ca com.google.android.gm/10135} BLOCKED
-12-06 16:16:02.122  3222  3236 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{bbf0b1f com.google.android.deskclock/10128} BLOCKED
-12-06 16:16:02.122  3222  3236 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{9eb57e5 com.google.android.calendar/10146} BLOCKED
-12-06 16:16:02.122  3222  3236 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{1595fc4 com.google.android.apps.youtube.music/10140} BLOCKED
-12-06 16:16:02.122  3222  3236 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{62aabef com.google.android.apps.photos/10134} BLOCKED
-12-06 16:16:02.122  3222  3236 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{bd61409 com.google.android.apps.messaging/10145} BLOCKED
-12-06 16:16:02.122  3222  3236 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{1549744 com.google.android.apps.maps/10136} BLOCKED
-12-06 16:16:02.122  3222  3236 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{83e2246 com.google.android.apps.docs/10137} BLOCKED
-12-06 16:16:02.122  3222  3236 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{d69341e com.android.dialer/10119} BLOCKED
-12-06 16:16:02.122  3222  3236 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{8049e40 com.android.contacts/10120} BLOCKED
-12-06 16:16:02.122  3222  3236 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{77ec059 com.android.chrome/10130} BLOCKED
-12-06 16:16:02.122  3222  3236 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{7af1179 com.android.camera2/10133} BLOCKED
-12-06 16:16:02.124  3222  3236 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{6ebf95e com.google.android.googlequicksearchbox/10123} BLOCKED
-12-06 16:16:02.124  3222  3236 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{6ebf95e com.google.android.googlequicksearchbox/10123} BLOCKED
-12-06 16:16:02.124  3222  3236 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{a6836fc com.google.android.documentsui/10092} BLOCKED
-12-06 16:16:02.124  3222  3236 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{52f0e12 com.google.android.youtube/10147} BLOCKED
-12-06 16:16:02.124  3222  3236 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{bf9a8f6 com.google.android.videos/10141} BLOCKED
-12-06 16:16:02.124  3222  3236 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{f64c8ca com.google.android.gm/10135} BLOCKED
-12-06 16:16:02.124  3222  3236 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{bbf0b1f com.google.android.deskclock/10128} BLOCKED
-12-06 16:16:02.124  3222  3236 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{9eb57e5 com.google.android.calendar/10146} BLOCKED
-12-06 16:16:02.124  3222  3236 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{1595fc4 com.google.android.apps.youtube.music/10140} BLOCKED
-12-06 16:16:02.124  3222  3236 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{62aabef com.google.android.apps.photos/10134} BLOCKED
-12-06 16:16:02.124  3222  3236 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{bd61409 com.google.android.apps.messaging/10145} BLOCKED
-12-06 16:16:02.124  3222  3236 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{1549744 com.google.android.apps.maps/10136} BLOCKED
-12-06 16:16:02.124  3222  3236 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{83e2246 com.google.android.apps.docs/10137} BLOCKED
-12-06 16:16:02.124  3222  3236 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{d69341e com.android.dialer/10119} BLOCKED
-12-06 16:16:02.124  3222  3236 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{8049e40 com.android.contacts/10120} BLOCKED
-12-06 16:16:02.124  3222  3236 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{77ec059 com.android.chrome/10130} BLOCKED
-12-06 16:16:02.124  3222  3236 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{7af1179 com.android.camera2/10133} BLOCKED
-12-06 16:16:03.121  3222  3264 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{6ebf95e com.google.android.googlequicksearchbox/10123} BLOCKED
-12-06 16:16:04.402  3222  3247 D ArtManagerInternalImpl: /data/misc/iorapd/cl.rodrigo.autolauncher/6/cl.rodrigo.autolauncher.MainActivity/compiled_traces/compiled_trace.pb doesn't exist
-12-06 16:16:04.412  3222  3247 I ActivityTaskManager: Displayed cl.rodrigo.autolauncher/.MainActivity: +2s701ms
-12-06 16:16:04.603  3222  3222 D NotificationService: 0|cl.rodrigo.autolauncher|1|null|10167: granting content://settings/system/notification_sound
-12-06 16:16:04.604  3222  3222 D NotificationService: 0|cl.rodrigo.autolauncher|1|null|10167: granting content://settings/system/notification_sound
-12-06 16:16:04.614  3401  3401 D InterruptionStateProvider: No bubble up: not allowed to bubble: 0|cl.rodrigo.autolauncher|1|null|10167
-12-06 16:16:04.614  3401  3401 D InterruptionStateProvider: No heads up: unimportant notification: 0|cl.rodrigo.autolauncher|1|null|10167
-12-06 16:16:05.795  7884  7884 I TetheringManager: registerTetheringEventCallback:cl.rodrigo.autolauncher
-12-06 16:16:07.519  7884  8037 D ProfileInstaller: Installing profile for cl.rodrigo.autolauncher
-12-06 16:16:16.736  3222  3908 I ActivityManager: Force stopping cl.rodrigo.autolauncher appid=10167 user=0: from pid 8044
-12-06 16:16:16.737  3222  3908 I ActivityManager: Killing 7884:cl.rodrigo.autolauncher/u0a167 (adj 0): stop cl.rodrigo.autolauncher due to from pid 8044
-12-06 16:16:16.745  3222  3908 W ActivityTaskManager: Force removing ActivityRecord{9d38648 u0 cl.rodrigo.autolauncher/.MainActivity t6 f}}: app died, no saved state
-12-06 16:16:16.750  3222  3908 I WindowManager:   Force finishing activity ActivityRecord{9d38648 u0 cl.rodrigo.autolauncher/.MainActivity t6 f} isExiting}
-12-06 16:16:16.750  3222  3908 W ActivityTaskManager: Duplicate finish request for r=ActivityRecord{9d38648 u0 cl.rodrigo.autolauncher/.MainActivity t6 f} isExiting}
-12-06 16:16:16.905  3222  4572 I ActivityManager: Force stopping cl.rodrigo.autolauncher appid=10167 user=0: from pid 8050
-12-06 16:16:17.006  3222  4552 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=cl.rodrigo.autolauncher/.MainActivity} from uid 2000
-12-06 16:16:17.032  3222  3249 I ActivityManager: Start proc 8069:cl.rodrigo.autolauncher/u0a167 for pre-top-activity {cl.rodrigo.autolauncher/cl.rodrigo.autolauncher.MainActivity}
-12-06 16:16:17.222  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{ef9bdee com.google.android.tts/10131} BLOCKED
-12-06 16:16:17.222  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{ef9bdee com.google.android.tts/10131} BLOCKED
-12-06 16:16:17.366  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{6ebf95e com.google.android.googlequicksearchbox/10123} BLOCKED
-12-06 16:16:17.366  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{6ebf95e com.google.android.googlequicksearchbox/10123} BLOCKED
-12-06 16:16:17.366  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{a6836fc com.google.android.documentsui/10092} BLOCKED
-12-06 16:16:17.366  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{52f0e12 com.google.android.youtube/10147} BLOCKED
-12-06 16:16:17.366  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{bf9a8f6 com.google.android.videos/10141} BLOCKED
-12-06 16:16:17.366  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{f64c8ca com.google.android.gm/10135} BLOCKED
-12-06 16:16:17.366  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{bbf0b1f com.google.android.deskclock/10128} BLOCKED
-12-06 16:16:17.366  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{9eb57e5 com.google.android.calendar/10146} BLOCKED
-12-06 16:16:17.366  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{1595fc4 com.google.android.apps.youtube.music/10140} BLOCKED
-12-06 16:16:17.366  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{62aabef com.google.android.apps.photos/10134} BLOCKED
-12-06 16:16:17.366  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{bd61409 com.google.android.apps.messaging/10145} BLOCKED
-12-06 16:16:17.366  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{1549744 com.google.android.apps.maps/10136} BLOCKED
-12-06 16:16:17.366  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{83e2246 com.google.android.apps.docs/10137} BLOCKED
-12-06 16:16:17.366  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{d69341e com.android.dialer/10119} BLOCKED
-12-06 16:16:17.366  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{8049e40 com.android.contacts/10120} BLOCKED
-12-06 16:16:17.366  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{77ec059 com.android.chrome/10130} BLOCKED
-12-06 16:16:17.366  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{7af1179 com.android.camera2/10133} BLOCKED
-12-06 16:16:17.369  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{6ebf95e com.google.android.googlequicksearchbox/10123} BLOCKED
-12-06 16:16:17.369  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{6ebf95e com.google.android.googlequicksearchbox/10123} BLOCKED
-12-06 16:16:17.369  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{a6836fc com.google.android.documentsui/10092} BLOCKED
-12-06 16:16:17.369  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{52f0e12 com.google.android.youtube/10147} BLOCKED
-12-06 16:16:17.369  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{bf9a8f6 com.google.android.videos/10141} BLOCKED
-12-06 16:16:17.369  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{f64c8ca com.google.android.gm/10135} BLOCKED
-12-06 16:16:17.369  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{bbf0b1f com.google.android.deskclock/10128} BLOCKED
-12-06 16:16:17.369  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{9eb57e5 com.google.android.calendar/10146} BLOCKED
-12-06 16:16:17.369  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{1595fc4 com.google.android.apps.youtube.music/10140} BLOCKED
-12-06 16:16:17.369  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{62aabef com.google.android.apps.photos/10134} BLOCKED
-12-06 16:16:17.369  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{bd61409 com.google.android.apps.messaging/10145} BLOCKED
-12-06 16:16:17.369  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{1549744 com.google.android.apps.maps/10136} BLOCKED
-12-06 16:16:17.369  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{83e2246 com.google.android.apps.docs/10137} BLOCKED
-12-06 16:16:17.369  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{d69341e com.android.dialer/10119} BLOCKED
-12-06 16:16:17.369  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{8049e40 com.android.contacts/10120} BLOCKED
-12-06 16:16:17.369  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{77ec059 com.android.chrome/10130} BLOCKED
-12-06 16:16:17.369  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{7af1179 com.android.camera2/10133} BLOCKED
-12-06 16:16:17.371  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{6ebf95e com.google.android.googlequicksearchbox/10123} BLOCKED
-12-06 16:16:17.371  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{6ebf95e com.google.android.googlequicksearchbox/10123} BLOCKED
-12-06 16:16:17.371  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{a6836fc com.google.android.documentsui/10092} BLOCKED
-12-06 16:16:17.371  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{52f0e12 com.google.android.youtube/10147} BLOCKED
-12-06 16:16:17.371  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{bf9a8f6 com.google.android.videos/10141} BLOCKED
-12-06 16:16:17.371  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{f64c8ca com.google.android.gm/10135} BLOCKED
-12-06 16:16:17.371  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{bbf0b1f com.google.android.deskclock/10128} BLOCKED
-12-06 16:16:17.371  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{9eb57e5 com.google.android.calendar/10146} BLOCKED
-12-06 16:16:17.371  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{1595fc4 com.google.android.apps.youtube.music/10140} BLOCKED
-12-06 16:16:17.371  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{62aabef com.google.android.apps.photos/10134} BLOCKED
-12-06 16:16:17.371  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{bd61409 com.google.android.apps.messaging/10145} BLOCKED
-12-06 16:16:17.371  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{1549744 com.google.android.apps.maps/10136} BLOCKED
-12-06 16:16:17.371  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{83e2246 com.google.android.apps.docs/10137} BLOCKED
-12-06 16:16:17.371  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{d69341e com.android.dialer/10119} BLOCKED
-12-06 16:16:17.371  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{8049e40 com.android.contacts/10120} BLOCKED
-12-06 16:16:17.371  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{77ec059 com.android.chrome/10130} BLOCKED
-12-06 16:16:17.371  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{7af1179 com.android.camera2/10133} BLOCKED
-12-06 16:16:17.373  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{6ebf95e com.google.android.googlequicksearchbox/10123} BLOCKED
-12-06 16:16:17.373  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{6ebf95e com.google.android.googlequicksearchbox/10123} BLOCKED
-12-06 16:16:17.373  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{a6836fc com.google.android.documentsui/10092} BLOCKED
-12-06 16:16:17.373  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{52f0e12 com.google.android.youtube/10147} BLOCKED
-12-06 16:16:17.373  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{bf9a8f6 com.google.android.videos/10141} BLOCKED
-12-06 16:16:17.373  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{f64c8ca com.google.android.gm/10135} BLOCKED
-12-06 16:16:17.373  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{bbf0b1f com.google.android.deskclock/10128} BLOCKED
-12-06 16:16:17.373  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{9eb57e5 com.google.android.calendar/10146} BLOCKED
-12-06 16:16:17.373  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{1595fc4 com.google.android.apps.youtube.music/10140} BLOCKED
-12-06 16:16:17.373  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{62aabef com.google.android.apps.photos/10134} BLOCKED
-12-06 16:16:17.373  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{bd61409 com.google.android.apps.messaging/10145} BLOCKED
-12-06 16:16:17.373  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{1549744 com.google.android.apps.maps/10136} BLOCKED
-12-06 16:16:17.373  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{83e2246 com.google.android.apps.docs/10137} BLOCKED
-12-06 16:16:17.373  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{d69341e com.android.dialer/10119} BLOCKED
-12-06 16:16:17.373  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{8049e40 com.android.contacts/10120} BLOCKED
-12-06 16:16:17.374  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{77ec059 com.android.chrome/10130} BLOCKED
-12-06 16:16:17.374  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{7af1179 com.android.camera2/10133} BLOCKED
-12-06 16:16:17.375  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{6ebf95e com.google.android.googlequicksearchbox/10123} BLOCKED
-12-06 16:16:17.375  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{6ebf95e com.google.android.googlequicksearchbox/10123} BLOCKED
-12-06 16:16:17.375  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{a6836fc com.google.android.documentsui/10092} BLOCKED
-12-06 16:16:17.375  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{52f0e12 com.google.android.youtube/10147} BLOCKED
-12-06 16:16:17.375  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{bf9a8f6 com.google.android.videos/10141} BLOCKED
-12-06 16:16:17.375  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{f64c8ca com.google.android.gm/10135} BLOCKED
-12-06 16:16:17.375  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{bbf0b1f com.google.android.deskclock/10128} BLOCKED
-12-06 16:16:17.375  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{9eb57e5 com.google.android.calendar/10146} BLOCKED
-12-06 16:16:17.375  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{1595fc4 com.google.android.apps.youtube.music/10140} BLOCKED
-12-06 16:16:17.375  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{62aabef com.google.android.apps.photos/10134} BLOCKED
-12-06 16:16:17.375  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{bd61409 com.google.android.apps.messaging/10145} BLOCKED
-12-06 16:16:17.375  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{1549744 com.google.android.apps.maps/10136} BLOCKED
-12-06 16:16:17.375  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{83e2246 com.google.android.apps.docs/10137} BLOCKED
-12-06 16:16:17.375  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{d69341e com.android.dialer/10119} BLOCKED
-12-06 16:16:17.375  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{8049e40 com.android.contacts/10120} BLOCKED
-12-06 16:16:17.375  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{77ec059 com.android.chrome/10130} BLOCKED
-12-06 16:16:17.375  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{7af1179 com.android.camera2/10133} BLOCKED
-12-06 16:16:17.377  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{6ebf95e com.google.android.googlequicksearchbox/10123} BLOCKED
-12-06 16:16:17.377  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{6ebf95e com.google.android.googlequicksearchbox/10123} BLOCKED
-12-06 16:16:17.378  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{a6836fc com.google.android.documentsui/10092} BLOCKED
-12-06 16:16:17.378  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{52f0e12 com.google.android.youtube/10147} BLOCKED
-12-06 16:16:17.378  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{bf9a8f6 com.google.android.videos/10141} BLOCKED
-12-06 16:16:17.378  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{f64c8ca com.google.android.gm/10135} BLOCKED
-12-06 16:16:17.378  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{bbf0b1f com.google.android.deskclock/10128} BLOCKED
-12-06 16:16:17.378  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{9eb57e5 com.google.android.calendar/10146} BLOCKED
-12-06 16:16:17.378  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{1595fc4 com.google.android.apps.youtube.music/10140} BLOCKED
-12-06 16:16:17.378  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{62aabef com.google.android.apps.photos/10134} BLOCKED
-12-06 16:16:17.378  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{bd61409 com.google.android.apps.messaging/10145} BLOCKED
-12-06 16:16:17.378  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{1549744 com.google.android.apps.maps/10136} BLOCKED
-12-06 16:16:17.378  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{83e2246 com.google.android.apps.docs/10137} BLOCKED
-12-06 16:16:17.378  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{d69341e com.android.dialer/10119} BLOCKED
-12-06 16:16:17.378  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{8049e40 com.android.contacts/10120} BLOCKED
-12-06 16:16:17.378  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{77ec059 com.android.chrome/10130} BLOCKED
-12-06 16:16:17.378  3222  4572 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{7af1179 com.android.camera2/10133} BLOCKED
-12-06 16:16:18.445  8069  8069 I TetheringManager: registerTetheringEventCallback:cl.rodrigo.autolauncher
-12-06 16:16:18.650  3222  3222 D NotificationService: 0|cl.rodrigo.autolauncher|1|null|10167: granting content://settings/system/notification_sound
-12-06 16:16:18.650  3222  3222 D NotificationService: 0|cl.rodrigo.autolauncher|1|null|10167: granting content://settings/system/notification_sound
-12-06 16:16:18.656  3401  3401 D InterruptionStateProvider: No bubble up: not allowed to bubble: 0|cl.rodrigo.autolauncher|1|null|10167
-12-06 16:16:18.656  3401  3401 D InterruptionStateProvider: No heads up: unimportant notification: 0|cl.rodrigo.autolauncher|1|null|10167
-12-06 16:16:19.124  3222  3247 D ArtManagerInternalImpl: /data/misc/iorapd/cl.rodrigo.autolauncher/6/cl.rodrigo.autolauncher.MainActivity/compiled_traces/compiled_trace.pb doesn't exist
-12-06 16:16:19.127  3222  3247 I ActivityTaskManager: Displayed cl.rodrigo.autolauncher/.MainActivity: +2s117ms
-12-06 16:16:22.416  8069  8139 D ProfileInstaller: Installing profile for cl.rodrigo.autolauncher
-12-06 16:17:27.654  3222  3604 I ActivityManager: Force stopping cl.rodrigo.autolauncher appid=10167 user=0: from pid 8164
-12-06 16:17:27.655  3222  3604 I ActivityManager: Killing 8069:cl.rodrigo.autolauncher/u0a167 (adj 0): stop cl.rodrigo.autolauncher due to from pid 8164
-12-06 16:17:27.656  3222  3604 W ActivityTaskManager: Force removing ActivityRecord{97c13e0 u0 cl.rodrigo.autolauncher/.MainActivity t7 f}}: app died, no saved state
-12-06 16:17:27.813  3222  4568 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=cl.rodrigo.autolauncher/.MainActivity} from uid 2000
-12-06 16:17:27.834  3222  3249 I ActivityManager: Start proc 8188:cl.rodrigo.autolauncher/u0a167 for pre-top-activity {cl.rodrigo.autolauncher/cl.rodrigo.autolauncher.MainActivity}
-12-06 16:17:28.018  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{ef9bdee com.google.android.tts/10131} BLOCKED
-12-06 16:17:28.018  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{ef9bdee com.google.android.tts/10131} BLOCKED
-12-06 16:17:28.166  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{6ebf95e com.google.android.googlequicksearchbox/10123} BLOCKED
-12-06 16:17:28.166  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{6ebf95e com.google.android.googlequicksearchbox/10123} BLOCKED
-12-06 16:17:28.166  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{a6836fc com.google.android.documentsui/10092} BLOCKED
-12-06 16:17:28.166  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{52f0e12 com.google.android.youtube/10147} BLOCKED
-12-06 16:17:28.166  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{bf9a8f6 com.google.android.videos/10141} BLOCKED
-12-06 16:17:28.166  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{f64c8ca com.google.android.gm/10135} BLOCKED
-12-06 16:17:28.166  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{bbf0b1f com.google.android.deskclock/10128} BLOCKED
-12-06 16:17:28.166  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{9eb57e5 com.google.android.calendar/10146} BLOCKED
-12-06 16:17:28.166  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{1595fc4 com.google.android.apps.youtube.music/10140} BLOCKED
-12-06 16:17:28.166  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{62aabef com.google.android.apps.photos/10134} BLOCKED
-12-06 16:17:28.166  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{bd61409 com.google.android.apps.messaging/10145} BLOCKED
-12-06 16:17:28.166  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{1549744 com.google.android.apps.maps/10136} BLOCKED
-12-06 16:17:28.166  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{83e2246 com.google.android.apps.docs/10137} BLOCKED
-12-06 16:17:28.166  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{d69341e com.android.dialer/10119} BLOCKED
-12-06 16:17:28.166  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{8049e40 com.android.contacts/10120} BLOCKED
-12-06 16:17:28.166  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{77ec059 com.android.chrome/10130} BLOCKED
-12-06 16:17:28.166  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{7af1179 com.android.camera2/10133} BLOCKED
-12-06 16:17:28.170  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{6ebf95e com.google.android.googlequicksearchbox/10123} BLOCKED
-12-06 16:17:28.170  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{6ebf95e com.google.android.googlequicksearchbox/10123} BLOCKED
-12-06 16:17:28.170  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{a6836fc com.google.android.documentsui/10092} BLOCKED
-12-06 16:17:28.170  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{52f0e12 com.google.android.youtube/10147} BLOCKED
-12-06 16:17:28.170  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{bf9a8f6 com.google.android.videos/10141} BLOCKED
-12-06 16:17:28.170  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{f64c8ca com.google.android.gm/10135} BLOCKED
-12-06 16:17:28.170  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{bbf0b1f com.google.android.deskclock/10128} BLOCKED
-12-06 16:17:28.170  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{9eb57e5 com.google.android.calendar/10146} BLOCKED
-12-06 16:17:28.170  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{1595fc4 com.google.android.apps.youtube.music/10140} BLOCKED
-12-06 16:17:28.170  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{62aabef com.google.android.apps.photos/10134} BLOCKED
-12-06 16:17:28.170  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{bd61409 com.google.android.apps.messaging/10145} BLOCKED
-12-06 16:17:28.170  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{1549744 com.google.android.apps.maps/10136} BLOCKED
-12-06 16:17:28.170  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{83e2246 com.google.android.apps.docs/10137} BLOCKED
-12-06 16:17:28.170  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{d69341e com.android.dialer/10119} BLOCKED
-12-06 16:17:28.170  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{8049e40 com.android.contacts/10120} BLOCKED
-12-06 16:17:28.170  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{77ec059 com.android.chrome/10130} BLOCKED
-12-06 16:17:28.170  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{7af1179 com.android.camera2/10133} BLOCKED
-12-06 16:17:28.172  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{6ebf95e com.google.android.googlequicksearchbox/10123} BLOCKED
-12-06 16:17:28.172  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{6ebf95e com.google.android.googlequicksearchbox/10123} BLOCKED
-12-06 16:17:28.172  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{a6836fc com.google.android.documentsui/10092} BLOCKED
-12-06 16:17:28.172  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{52f0e12 com.google.android.youtube/10147} BLOCKED
-12-06 16:17:28.172  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{bf9a8f6 com.google.android.videos/10141} BLOCKED
-12-06 16:17:28.172  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{f64c8ca com.google.android.gm/10135} BLOCKED
-12-06 16:17:28.172  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{bbf0b1f com.google.android.deskclock/10128} BLOCKED
-12-06 16:17:28.172  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{9eb57e5 com.google.android.calendar/10146} BLOCKED
-12-06 16:17:28.172  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{1595fc4 com.google.android.apps.youtube.music/10140} BLOCKED
-12-06 16:17:28.172  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{62aabef com.google.android.apps.photos/10134} BLOCKED
-12-06 16:17:28.172  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{bd61409 com.google.android.apps.messaging/10145} BLOCKED
-12-06 16:17:28.172  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{1549744 com.google.android.apps.maps/10136} BLOCKED
-12-06 16:17:28.172  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{83e2246 com.google.android.apps.docs/10137} BLOCKED
-12-06 16:17:28.172  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{d69341e com.android.dialer/10119} BLOCKED
-12-06 16:17:28.172  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{8049e40 com.android.contacts/10120} BLOCKED
-12-06 16:17:28.172  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{77ec059 com.android.chrome/10130} BLOCKED
-12-06 16:17:28.172  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{7af1179 com.android.camera2/10133} BLOCKED
-12-06 16:17:28.174  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{6ebf95e com.google.android.googlequicksearchbox/10123} BLOCKED
-12-06 16:17:28.174  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{6ebf95e com.google.android.googlequicksearchbox/10123} BLOCKED
-12-06 16:17:28.174  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{a6836fc com.google.android.documentsui/10092} BLOCKED
-12-06 16:17:28.174  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{52f0e12 com.google.android.youtube/10147} BLOCKED
-12-06 16:17:28.174  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{bf9a8f6 com.google.android.videos/10141} BLOCKED
-12-06 16:17:28.174  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{f64c8ca com.google.android.gm/10135} BLOCKED
-12-06 16:17:28.174  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{bbf0b1f com.google.android.deskclock/10128} BLOCKED
-12-06 16:17:28.174  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{9eb57e5 com.google.android.calendar/10146} BLOCKED
-12-06 16:17:28.174  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{1595fc4 com.google.android.apps.youtube.music/10140} BLOCKED
-12-06 16:17:28.174  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{62aabef com.google.android.apps.photos/10134} BLOCKED
-12-06 16:17:28.174  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{bd61409 com.google.android.apps.messaging/10145} BLOCKED
-12-06 16:17:28.174  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{1549744 com.google.android.apps.maps/10136} BLOCKED
-12-06 16:17:28.175  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{83e2246 com.google.android.apps.docs/10137} BLOCKED
-12-06 16:17:28.175  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{d69341e com.android.dialer/10119} BLOCKED
-12-06 16:17:28.175  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{8049e40 com.android.contacts/10120} BLOCKED
-12-06 16:17:28.175  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{77ec059 com.android.chrome/10130} BLOCKED
-12-06 16:17:28.175  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{7af1179 com.android.camera2/10133} BLOCKED
-12-06 16:17:28.177  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{6ebf95e com.google.android.googlequicksearchbox/10123} BLOCKED
-12-06 16:17:28.177  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{6ebf95e com.google.android.googlequicksearchbox/10123} BLOCKED
-12-06 16:17:28.177  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{a6836fc com.google.android.documentsui/10092} BLOCKED
-12-06 16:17:28.177  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{52f0e12 com.google.android.youtube/10147} BLOCKED
-12-06 16:17:28.177  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{bf9a8f6 com.google.android.videos/10141} BLOCKED
-12-06 16:17:28.177  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{f64c8ca com.google.android.gm/10135} BLOCKED
-12-06 16:17:28.177  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{bbf0b1f com.google.android.deskclock/10128} BLOCKED
-12-06 16:17:28.177  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{9eb57e5 com.google.android.calendar/10146} BLOCKED
-12-06 16:17:28.177  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{1595fc4 com.google.android.apps.youtube.music/10140} BLOCKED
-12-06 16:17:28.177  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{62aabef com.google.android.apps.photos/10134} BLOCKED
-12-06 16:17:28.177  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{bd61409 com.google.android.apps.messaging/10145} BLOCKED
-12-06 16:17:28.177  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{1549744 com.google.android.apps.maps/10136} BLOCKED
-12-06 16:17:28.177  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{83e2246 com.google.android.apps.docs/10137} BLOCKED
-12-06 16:17:28.177  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{d69341e com.android.dialer/10119} BLOCKED
-12-06 16:17:28.177  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{8049e40 com.android.contacts/10120} BLOCKED
-12-06 16:17:28.177  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{77ec059 com.android.chrome/10130} BLOCKED
-12-06 16:17:28.177  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{7af1179 com.android.camera2/10133} BLOCKED
-12-06 16:17:28.179  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{6ebf95e com.google.android.googlequicksearchbox/10123} BLOCKED
-12-06 16:17:28.179  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{6ebf95e com.google.android.googlequicksearchbox/10123} BLOCKED
-12-06 16:17:28.179  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{a6836fc com.google.android.documentsui/10092} BLOCKED
-12-06 16:17:28.179  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{52f0e12 com.google.android.youtube/10147} BLOCKED
-12-06 16:17:28.179  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{bf9a8f6 com.google.android.videos/10141} BLOCKED
-12-06 16:17:28.179  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{f64c8ca com.google.android.gm/10135} BLOCKED
-12-06 16:17:28.179  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{bbf0b1f com.google.android.deskclock/10128} BLOCKED
-12-06 16:17:28.179  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{9eb57e5 com.google.android.calendar/10146} BLOCKED
-12-06 16:17:28.179  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{1595fc4 com.google.android.apps.youtube.music/10140} BLOCKED
-12-06 16:17:28.179  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{62aabef com.google.android.apps.photos/10134} BLOCKED
-12-06 16:17:28.179  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{bd61409 com.google.android.apps.messaging/10145} BLOCKED
-12-06 16:17:28.179  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{1549744 com.google.android.apps.maps/10136} BLOCKED
-12-06 16:17:28.179  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{83e2246 com.google.android.apps.docs/10137} BLOCKED
-12-06 16:17:28.179  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{d69341e com.android.dialer/10119} BLOCKED
-12-06 16:17:28.179  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{8049e40 com.android.contacts/10120} BLOCKED
-12-06 16:17:28.179  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{77ec059 com.android.chrome/10130} BLOCKED
-12-06 16:17:28.179  3222  4262 I AppsFilter: interaction: PackageSetting{b570f69 cl.rodrigo.autolauncher/10167} -> PackageSetting{7af1179 com.android.camera2/10133} BLOCKED
-12-06 16:17:29.212  8188  8188 I TetheringManager: registerTetheringEventCallback:cl.rodrigo.autolauncher
-12-06 16:17:29.417  3222  3222 D NotificationService: 0|cl.rodrigo.autolauncher|1|null|10167: granting content://settings/system/notification_sound
-12-06 16:17:29.417  3222  3222 D NotificationService: 0|cl.rodrigo.autolauncher|1|null|10167: granting content://settings/system/notification_sound
-12-06 16:17:29.422  3401  3401 D InterruptionStateProvider: No bubble up: not allowed to bubble: 0|cl.rodrigo.autolauncher|1|null|10167
-12-06 16:17:29.423  3401  3401 D InterruptionStateProvider: No heads up: unimportant notification: 0|cl.rodrigo.autolauncher|1|null|10167
-12-06 16:17:29.800  3222  3247 D ArtManagerInternalImpl: /data/misc/iorapd/cl.rodrigo.autolauncher/6/cl.rodrigo.autolauncher.MainActivity/compiled_traces/compiled_trace.pb doesn't exist
-12-06 16:17:29.802  3222  3247 I ActivityTaskManager: Displayed cl.rodrigo.autolauncher/.MainActivity: +1s983ms
-12-06 16:17:33.535  8188  8251 D ProfileInstaller: Installing profile for cl.rodrigo.autolauncher
+12-09 08:34:57.648  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{5e9dab6 com.google.android.ims/10114} BLOCKED
+12-09 08:34:57.648  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{3f9c3b7 com.google.android.tag/10077} BLOCKED
+12-09 08:34:57.648  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{25aeb2b com.google.android.tts/10128} BLOCKED
+12-09 08:34:57.648  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{1844724 com.google.android.partnersetup/10116} BLOCKED
+12-09 08:34:57.648  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{cd7728d com.android.safetyregulatoryinfo/10103} BLOCKED
+12-09 08:34:57.648  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{2b0ec42 com.google.android.apps.wallpaper.nexus/10126} BLOCKED
+12-09 08:34:57.648  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{a5ce453 com.google.android.videos/10141} BLOCKED
+12-09 08:34:57.648  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{250b190 com.google.android.apps.nexuslauncher/10152} BLOCKED
+12-09 08:34:57.648  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{7d5aa89 com.android.theme.font.notoserifsource/10041} BLOCKED
+12-09 08:34:57.648  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{ee58a8e com.android.theme.icon_pack.filled.android/10055} BLOCKED
+12-09 08:34:57.648  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{fc772af com.android.internal.display.cutout.emulation.waterfall/10070} BLOCKED
+12-09 08:34:57.648  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{f3756bc com.android.theme.icon_pack.circular.systemui/10032} BLOCKED
+12-09 08:34:57.648  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{8656645 com.android.providers.contacts.auto_generated_rro_product__/10036} BLOCKED
+12-09 08:34:57.648  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{6b3c19a com.google.android.feedback/10150} BLOCKED
+12-09 08:34:57.648  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{6a28acb com.google.android.printservice.recommendation/10093} BLOCKED
+12-09 08:34:57.648  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{d8122a8 com.google.android.apps.photos/10135} BLOCKED
+12-09 08:34:57.648  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{db89d6a com.google.android.calendar/10147} BLOCKED
+12-09 08:34:57.648  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{e7b21c1 com.google.android.documentsui/10092} BLOCKED
+12-09 08:34:57.648  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{afc5d66 com.android.systemui.emulation.pixel_3a_xl/10030} BLOCKED
+12-09 08:34:57.648  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{4cd08a7 com.google.mainline.telemetry/10124} BLOCKED
+12-09 08:34:57.648  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{c19c154 com.android.carrierconfig.auto_generated_rro_product__/10033} BLOCKED
+12-09 08:34:57.648  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{ad718fd com.android.providers.partnerbookmarks/10096} BLOCKED
+12-09 08:34:57.648  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{7e0e9f2 com.android.providers.telephony.auto_generated_rro_product__/10018} BLOCKED
+12-09 08:34:57.648  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{5378843 com.android.theme.icon.squircle/10015} BLOCKED
+12-09 08:34:57.648  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{afb9ec0 com.android.internal.emulation.pixel_2_xl/10052} BLOCKED
+12-09 08:34:57.648  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{147f9 com.android.internal.emulation.pixel_3_xl/10073} BLOCKED
+12-09 08:34:57.648  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{80fb33e com.android.internal.emulation.pixel_4_xl/10044} BLOCKED
+12-09 08:34:57.648  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{740659f com.android.storagemanager/10154} BLOCKED
+12-09 08:34:57.648  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{d5be6ec com.android.bookmarkprovider/10094} BLOCKED
+12-09 08:34:57.648  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{7056ab5 com.google.android.overlay.pixelconfigcommon/10043} BLOCKED
+12-09 08:34:57.648  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{cfc54a com.google.android.apps.pixelmigrate/10112} BLOCKED
+12-09 08:34:57.648  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{7cfbcbb com.android.theme.icon_pack.filled.launcher/10028} BLOCKED
+12-09 08:34:57.648  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{29685d8 com.android.systemui.emulation.pixel_3a/10063} BLOCKED
+12-09 08:34:57.648  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{3eefd31 com.android.systemui.emulation.pixel_4a/10024} BLOCKED
+12-09 08:34:57.648  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{d473ea4 com.google.android.projection.gearhead/10115} BLOCKED
+12-09 08:34:57.648  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{2ccec16 com.android.cts.ctsshim/10165} BLOCKED
+12-09 08:34:57.648  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{336997 com.google.android.wifi.resources/10160} BLOCKED
+12-09 08:34:57.648  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{1da2784 com.android.theme.icon_pack.circular.launcher/10050} BLOCKED
+12-09 08:34:57.649  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{6053b6d com.google.android.apps.wallpaper/10153} BLOCKED
+12-09 08:34:57.649  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{ba3b3a2 com.android.settings.auto_generated_rro_product__/10056} BLOCKED
+12-09 08:34:57.649  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{6bb0833 com.android.internal.systemui.navbar.gestural/10025} BLOCKED
+12-09 08:34:57.649  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{49437f0 com.android.theme.color.orchid/10045} BLOCKED
+12-09 08:34:57.649  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{fc72169 com.google.android.apps.youtube.music/10140} BLOCKED
+12-09 08:34:57.649  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{42d67ee com.android.theme.color.purple/10059} BLOCKED
+12-09 08:34:57.649  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{d13f48f com.google.android.apps.nexuslauncher.auto_generated_rro_product__/10026} BLOCKED
+12-09 08:34:57.649  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{b9ce31c com.google.android.cellbroadcastreceiver/10159} BLOCKED
+12-09 08:34:57.649  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{2a76b25 com.android.phone.auto_generated_rro_product__/10048} BLOCKED
+12-09 08:34:57.649  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{78c14fa android.auto_generated_rro_product__/10053} BLOCKED
+12-09 08:34:57.649  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{8654aab com.android.theme.icon.roundedrect/10040} BLOCKED
+12-09 08:34:57.649  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{b231508 com.android.internal.systemui.navbar.gestural_narrow_back/10066} BLOCKED
+12-09 08:34:57.649  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{a8894a1 com.android.theme.icon_pack.rounded.settings/10014} BLOCKED
+12-09 08:34:57.649  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{ef686c6 com.google.android.inputmethod.latin/10132} BLOCKED
+12-09 08:34:57.649  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{f2be687 com.android.theme.icon_pack.circular.android/10035} BLOCKED
+12-09 08:34:57.649  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{95879b4 com.google.android.apps.restore/10122} BLOCKED
+12-09 08:34:57.650  3285  6108 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{e10f51b com.google.android.googlequicksearchbox/10123} BLOCKED
+12-09 08:34:57.650  3285  6108 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{e10f51b com.google.android.googlequicksearchbox/10123} BLOCKED
+12-09 08:34:57.650  3285  6108 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{e7b21c1 com.google.android.documentsui/10092} BLOCKED
+12-09 08:34:57.650  3285  6108 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{abcd7ff com.google.android.youtube/10145} BLOCKED
+12-09 08:34:57.650  3285  6108 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{a5ce453 com.google.android.videos/10141} BLOCKED
+12-09 08:34:57.650  3285  6108 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{2d08dd7 com.google.android.gm/10133} BLOCKED
+12-09 08:34:57.650  3285  6108 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{aee0118 com.google.android.deskclock/10130} BLOCKED
+12-09 08:34:57.650  3285  6108 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{db89d6a com.google.android.calendar/10147} BLOCKED
+12-09 08:34:57.650  3285  6108 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{fc72169 com.google.android.apps.youtube.music/10140} BLOCKED
+12-09 08:34:57.650  3285  6108 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{d8122a8 com.google.android.apps.photos/10135} BLOCKED
+12-09 08:34:57.650  3285  6108 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{16aaada com.google.android.apps.messaging/10146} BLOCKED
+12-09 08:34:57.650  3285  6108 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{498499d com.google.android.apps.maps/10138} BLOCKED
+12-09 08:34:57.650  3285  6108 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{5fc1c63 com.google.android.apps.docs/10139} BLOCKED
+12-09 08:34:57.650  3285  6108 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{dceb4db com.android.dialer/10121} BLOCKED
+12-09 08:34:57.650  3285  6108 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{22b40f5 com.android.contacts/10120} BLOCKED
+12-09 08:34:57.650  3285  6108 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{b4d09ea com.android.chrome/10131} BLOCKED
+12-09 08:34:57.650  3285  6108 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{cb37e8a com.android.camera2/10134} BLOCKED
+12-09 08:34:57.659  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{e10f51b com.google.android.googlequicksearchbox/10123} BLOCKED
+12-09 08:34:57.659  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{e10f51b com.google.android.googlequicksearchbox/10123} BLOCKED
+12-09 08:34:57.659  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{e7b21c1 com.google.android.documentsui/10092} BLOCKED
+12-09 08:34:57.659  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{abcd7ff com.google.android.youtube/10145} BLOCKED
+12-09 08:34:57.659  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{a5ce453 com.google.android.videos/10141} BLOCKED
+12-09 08:34:57.659  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{2d08dd7 com.google.android.gm/10133} BLOCKED
+12-09 08:34:57.659  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{aee0118 com.google.android.deskclock/10130} BLOCKED
+12-09 08:34:57.659  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{db89d6a com.google.android.calendar/10147} BLOCKED
+12-09 08:34:57.659  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{fc72169 com.google.android.apps.youtube.music/10140} BLOCKED
+12-09 08:34:57.659  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{d8122a8 com.google.android.apps.photos/10135} BLOCKED
+12-09 08:34:57.659  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{16aaada com.google.android.apps.messaging/10146} BLOCKED
+12-09 08:34:57.659  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{498499d com.google.android.apps.maps/10138} BLOCKED
+12-09 08:34:57.659  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{5fc1c63 com.google.android.apps.docs/10139} BLOCKED
+12-09 08:34:57.659  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{dceb4db com.android.dialer/10121} BLOCKED
+12-09 08:34:57.659  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{22b40f5 com.android.contacts/10120} BLOCKED
+12-09 08:34:57.659  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{b4d09ea com.android.chrome/10131} BLOCKED
+12-09 08:34:57.659  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{cb37e8a com.android.camera2/10134} BLOCKED
+12-09 08:34:57.661  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{e10f51b com.google.android.googlequicksearchbox/10123} BLOCKED
+12-09 08:34:57.661  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{e10f51b com.google.android.googlequicksearchbox/10123} BLOCKED
+12-09 08:34:57.661  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{e7b21c1 com.google.android.documentsui/10092} BLOCKED
+12-09 08:34:57.661  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{abcd7ff com.google.android.youtube/10145} BLOCKED
+12-09 08:34:57.661  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{a5ce453 com.google.android.videos/10141} BLOCKED
+12-09 08:34:57.661  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{2d08dd7 com.google.android.gm/10133} BLOCKED
+12-09 08:34:57.661  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{aee0118 com.google.android.deskclock/10130} BLOCKED
+12-09 08:34:57.661  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{db89d6a com.google.android.calendar/10147} BLOCKED
+12-09 08:34:57.661  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{fc72169 com.google.android.apps.youtube.music/10140} BLOCKED
+12-09 08:34:57.661  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{d8122a8 com.google.android.apps.photos/10135} BLOCKED
+12-09 08:34:57.661  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{16aaada com.google.android.apps.messaging/10146} BLOCKED
+12-09 08:34:57.661  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{498499d com.google.android.apps.maps/10138} BLOCKED
+12-09 08:34:57.661  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{5fc1c63 com.google.android.apps.docs/10139} BLOCKED
+12-09 08:34:57.661  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{dceb4db com.android.dialer/10121} BLOCKED
+12-09 08:34:57.661  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{22b40f5 com.android.contacts/10120} BLOCKED
+12-09 08:34:57.661  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{b4d09ea com.android.chrome/10131} BLOCKED
+12-09 08:34:57.661  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{cb37e8a com.android.camera2/10134} BLOCKED
+12-09 08:34:57.664  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{e10f51b com.google.android.googlequicksearchbox/10123} BLOCKED
+12-09 08:34:57.664  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{e10f51b com.google.android.googlequicksearchbox/10123} BLOCKED
+12-09 08:34:57.664  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{e7b21c1 com.google.android.documentsui/10092} BLOCKED
+12-09 08:34:57.664  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{abcd7ff com.google.android.youtube/10145} BLOCKED
+12-09 08:34:57.664  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{a5ce453 com.google.android.videos/10141} BLOCKED
+12-09 08:34:57.664  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{2d08dd7 com.google.android.gm/10133} BLOCKED
+12-09 08:34:57.664  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{aee0118 com.google.android.deskclock/10130} BLOCKED
+12-09 08:34:57.664  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{db89d6a com.google.android.calendar/10147} BLOCKED
+12-09 08:34:57.664  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{fc72169 com.google.android.apps.youtube.music/10140} BLOCKED
+12-09 08:34:57.664  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{d8122a8 com.google.android.apps.photos/10135} BLOCKED
+12-09 08:34:57.664  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{16aaada com.google.android.apps.messaging/10146} BLOCKED
+12-09 08:34:57.664  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{498499d com.google.android.apps.maps/10138} BLOCKED
+12-09 08:34:57.664  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{5fc1c63 com.google.android.apps.docs/10139} BLOCKED
+12-09 08:34:57.664  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{dceb4db com.android.dialer/10121} BLOCKED
+12-09 08:34:57.664  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{22b40f5 com.android.contacts/10120} BLOCKED
+12-09 08:34:57.664  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{b4d09ea com.android.chrome/10131} BLOCKED
+12-09 08:34:57.664  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{cb37e8a com.android.camera2/10134} BLOCKED
+12-09 08:34:57.667  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{e10f51b com.google.android.googlequicksearchbox/10123} BLOCKED
+12-09 08:34:57.667  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{e10f51b com.google.android.googlequicksearchbox/10123} BLOCKED
+12-09 08:34:57.667  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{e7b21c1 com.google.android.documentsui/10092} BLOCKED
+12-09 08:34:57.667  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{abcd7ff com.google.android.youtube/10145} BLOCKED
+12-09 08:34:57.667  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{a5ce453 com.google.android.videos/10141} BLOCKED
+12-09 08:34:57.667  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{2d08dd7 com.google.android.gm/10133} BLOCKED
+12-09 08:34:57.667  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{aee0118 com.google.android.deskclock/10130} BLOCKED
+12-09 08:34:57.667  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{db89d6a com.google.android.calendar/10147} BLOCKED
+12-09 08:34:57.667  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{fc72169 com.google.android.apps.youtube.music/10140} BLOCKED
+12-09 08:34:57.667  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{d8122a8 com.google.android.apps.photos/10135} BLOCKED
+12-09 08:34:57.667  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{16aaada com.google.android.apps.messaging/10146} BLOCKED
+12-09 08:34:57.667  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{498499d com.google.android.apps.maps/10138} BLOCKED
+12-09 08:34:57.667  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{5fc1c63 com.google.android.apps.docs/10139} BLOCKED
+12-09 08:34:57.667  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{dceb4db com.android.dialer/10121} BLOCKED
+12-09 08:34:57.667  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{22b40f5 com.android.contacts/10120} BLOCKED
+12-09 08:34:57.667  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{b4d09ea com.android.chrome/10131} BLOCKED
+12-09 08:34:57.667  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{cb37e8a com.android.camera2/10134} BLOCKED
+12-09 08:34:57.671  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{e10f51b com.google.android.googlequicksearchbox/10123} BLOCKED
+12-09 08:34:57.671  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{e10f51b com.google.android.googlequicksearchbox/10123} BLOCKED
+12-09 08:34:57.671  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{e7b21c1 com.google.android.documentsui/10092} BLOCKED
+12-09 08:34:57.671  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{abcd7ff com.google.android.youtube/10145} BLOCKED
+12-09 08:34:57.671  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{a5ce453 com.google.android.videos/10141} BLOCKED
+12-09 08:34:57.671  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{2d08dd7 com.google.android.gm/10133} BLOCKED
+12-09 08:34:57.671  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{aee0118 com.google.android.deskclock/10130} BLOCKED
+12-09 08:34:57.671  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{db89d6a com.google.android.calendar/10147} BLOCKED
+12-09 08:34:57.671  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{fc72169 com.google.android.apps.youtube.music/10140} BLOCKED
+12-09 08:34:57.671  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{d8122a8 com.google.android.apps.photos/10135} BLOCKED
+12-09 08:34:57.671  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{16aaada com.google.android.apps.messaging/10146} BLOCKED
+12-09 08:34:57.671  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{498499d com.google.android.apps.maps/10138} BLOCKED
+12-09 08:34:57.671  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{5fc1c63 com.google.android.apps.docs/10139} BLOCKED
+12-09 08:34:57.671  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{dceb4db com.android.dialer/10121} BLOCKED
+12-09 08:34:57.671  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{22b40f5 com.android.contacts/10120} BLOCKED
+12-09 08:34:57.671  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{b4d09ea com.android.chrome/10131} BLOCKED
+12-09 08:34:57.671  3285  4051 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{cb37e8a com.android.camera2/10134} BLOCKED
+12-09 08:35:00.065  3285  3310 D ArtManagerInternalImpl: /data/misc/iorapd/cl.rodrigo.autolauncher/7/cl.rodrigo.autolauncher.MainActivity/compiled_traces/compiled_trace.pb doesn't exist
+12-09 08:35:00.069  3285  3310 I ActivityTaskManager: Displayed cl.rodrigo.autolauncher/.MainActivity: +2s883ms
+12-09 08:35:00.267  3285  3285 D NotificationService: 0|cl.rodrigo.autolauncher|1|null|10167: granting content://settings/system/notification_sound
+12-09 08:35:00.268  3285  3285 D NotificationService: 0|cl.rodrigo.autolauncher|1|null|10167: granting content://settings/system/notification_sound
+12-09 08:35:00.300  3466  3466 D InterruptionStateProvider: No bubble up: not allowed to bubble: 0|cl.rodrigo.autolauncher|1|null|10167
+12-09 08:35:00.300  3466  3466 D InterruptionStateProvider: No heads up: unimportant notification: 0|cl.rodrigo.autolauncher|1|null|10167
+12-09 08:35:01.314  7999  7999 I TetheringManager: registerTetheringEventCallback:cl.rodrigo.autolauncher
+12-09 08:35:02.763  7999  8091 D ProfileInstaller: Installing profile for cl.rodrigo.autolauncher
+12-09 08:35:12.235  3285  6179 I ActivityManager: Force stopping cl.rodrigo.autolauncher appid=10167 user=0: from pid 8124
+12-09 08:35:12.235  3285  6179 I ActivityManager: Killing 7999:cl.rodrigo.autolauncher/u0a167 (adj 0): stop cl.rodrigo.autolauncher due to from pid 8124
+12-09 08:35:12.237  3285  6179 W ActivityTaskManager: Force removing ActivityRecord{a422f9 u0 cl.rodrigo.autolauncher/.MainActivity t6 f}}: app died, no saved state
+12-09 08:35:12.256  3285  3352 W InputDispatcher: channel '8765c0f cl.rodrigo.autolauncher/cl.rodrigo.autolauncher.MainActivity (server)' ~ Consumer closed input channel or an error occurred.  events=0x9
+12-09 08:35:12.256  3285  3352 E InputDispatcher: channel '8765c0f cl.rodrigo.autolauncher/cl.rodrigo.autolauncher.MainActivity (server)' ~ Channel is unrecoverably broken and will be disposed!
+12-09 08:35:12.259  3285  3352 W InputDispatcher: channel 'dc26795 cl.rodrigo.autolauncher/cl.rodrigo.autolauncher.MainActivity (server)' ~ Consumer closed input channel or an error occurred.  events=0x9
+12-09 08:35:12.259  3285  3352 E InputDispatcher: channel 'dc26795 cl.rodrigo.autolauncher/cl.rodrigo.autolauncher.MainActivity (server)' ~ Channel is unrecoverably broken and will be disposed!
+12-09 08:35:12.270  3285  3877 I WindowManager: WIN DEATH: Window{dc26795 u0 cl.rodrigo.autolauncher/cl.rodrigo.autolauncher.MainActivity}
+12-09 08:35:12.270  3285  3877 W InputDispatcher: Attempted to unregister already unregistered input channel 'dc26795 cl.rodrigo.autolauncher/cl.rodrigo.autolauncher.MainActivity (server)'
+12-09 08:35:12.271  3285  3877 W InputDispatcher: Attempted to unregister already unregistered input channel '8765c0f cl.rodrigo.autolauncher/cl.rodrigo.autolauncher.MainActivity (server)'
+12-09 08:35:12.372  3285  7128 I ActivityManager: Force stopping cl.rodrigo.autolauncher appid=10167 user=0: from pid 8132
+12-09 08:35:12.514  3285  6179 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=cl.rodrigo.autolauncher/.MainActivity} from uid 2000
+12-09 08:35:12.540  3285  3312 I ActivityManager: Start proc 8151:cl.rodrigo.autolauncher/u0a167 for pre-top-activity {cl.rodrigo.autolauncher/cl.rodrigo.autolauncher.MainActivity}
+12-09 08:35:12.733  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{25aeb2b com.google.android.tts/10128} BLOCKED
+12-09 08:35:12.733  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{25aeb2b com.google.android.tts/10128} BLOCKED
+12-09 08:35:12.837  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{e10f51b com.google.android.googlequicksearchbox/10123} BLOCKED
+12-09 08:35:12.838  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{e10f51b com.google.android.googlequicksearchbox/10123} BLOCKED
+12-09 08:35:12.838  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{e7b21c1 com.google.android.documentsui/10092} BLOCKED
+12-09 08:35:12.838  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{abcd7ff com.google.android.youtube/10145} BLOCKED
+12-09 08:35:12.838  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{a5ce453 com.google.android.videos/10141} BLOCKED
+12-09 08:35:12.838  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{2d08dd7 com.google.android.gm/10133} BLOCKED
+12-09 08:35:12.838  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{aee0118 com.google.android.deskclock/10130} BLOCKED
+12-09 08:35:12.838  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{db89d6a com.google.android.calendar/10147} BLOCKED
+12-09 08:35:12.838  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{fc72169 com.google.android.apps.youtube.music/10140} BLOCKED
+12-09 08:35:12.838  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{d8122a8 com.google.android.apps.photos/10135} BLOCKED
+12-09 08:35:12.838  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{16aaada com.google.android.apps.messaging/10146} BLOCKED
+12-09 08:35:12.838  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{498499d com.google.android.apps.maps/10138} BLOCKED
+12-09 08:35:12.838  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{5fc1c63 com.google.android.apps.docs/10139} BLOCKED
+12-09 08:35:12.838  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{dceb4db com.android.dialer/10121} BLOCKED
+12-09 08:35:12.838  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{22b40f5 com.android.contacts/10120} BLOCKED
+12-09 08:35:12.838  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{b4d09ea com.android.chrome/10131} BLOCKED
+12-09 08:35:12.838  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{cb37e8a com.android.camera2/10134} BLOCKED
+12-09 08:35:12.841  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{e10f51b com.google.android.googlequicksearchbox/10123} BLOCKED
+12-09 08:35:12.841  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{e10f51b com.google.android.googlequicksearchbox/10123} BLOCKED
+12-09 08:35:12.841  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{e7b21c1 com.google.android.documentsui/10092} BLOCKED
+12-09 08:35:12.841  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{abcd7ff com.google.android.youtube/10145} BLOCKED
+12-09 08:35:12.841  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{a5ce453 com.google.android.videos/10141} BLOCKED
+12-09 08:35:12.841  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{2d08dd7 com.google.android.gm/10133} BLOCKED
+12-09 08:35:12.841  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{aee0118 com.google.android.deskclock/10130} BLOCKED
+12-09 08:35:12.841  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{db89d6a com.google.android.calendar/10147} BLOCKED
+12-09 08:35:12.841  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{fc72169 com.google.android.apps.youtube.music/10140} BLOCKED
+12-09 08:35:12.841  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{d8122a8 com.google.android.apps.photos/10135} BLOCKED
+12-09 08:35:12.841  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{16aaada com.google.android.apps.messaging/10146} BLOCKED
+12-09 08:35:12.841  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{498499d com.google.android.apps.maps/10138} BLOCKED
+12-09 08:35:12.841  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{5fc1c63 com.google.android.apps.docs/10139} BLOCKED
+12-09 08:35:12.841  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{dceb4db com.android.dialer/10121} BLOCKED
+12-09 08:35:12.841  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{22b40f5 com.android.contacts/10120} BLOCKED
+12-09 08:35:12.841  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{b4d09ea com.android.chrome/10131} BLOCKED
+12-09 08:35:12.841  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{cb37e8a com.android.camera2/10134} BLOCKED
+12-09 08:35:12.843  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{e10f51b com.google.android.googlequicksearchbox/10123} BLOCKED
+12-09 08:35:12.843  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{e10f51b com.google.android.googlequicksearchbox/10123} BLOCKED
+12-09 08:35:12.843  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{e7b21c1 com.google.android.documentsui/10092} BLOCKED
+12-09 08:35:12.843  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{abcd7ff com.google.android.youtube/10145} BLOCKED
+12-09 08:35:12.843  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{a5ce453 com.google.android.videos/10141} BLOCKED
+12-09 08:35:12.843  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{2d08dd7 com.google.android.gm/10133} BLOCKED
+12-09 08:35:12.843  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{aee0118 com.google.android.deskclock/10130} BLOCKED
+12-09 08:35:12.843  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{db89d6a com.google.android.calendar/10147} BLOCKED
+12-09 08:35:12.843  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{fc72169 com.google.android.apps.youtube.music/10140} BLOCKED
+12-09 08:35:12.843  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{d8122a8 com.google.android.apps.photos/10135} BLOCKED
+12-09 08:35:12.843  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{16aaada com.google.android.apps.messaging/10146} BLOCKED
+12-09 08:35:12.843  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{498499d com.google.android.apps.maps/10138} BLOCKED
+12-09 08:35:12.843  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{5fc1c63 com.google.android.apps.docs/10139} BLOCKED
+12-09 08:35:12.843  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{dceb4db com.android.dialer/10121} BLOCKED
+12-09 08:35:12.843  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{22b40f5 com.android.contacts/10120} BLOCKED
+12-09 08:35:12.843  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{b4d09ea com.android.chrome/10131} BLOCKED
+12-09 08:35:12.843  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{cb37e8a com.android.camera2/10134} BLOCKED
+12-09 08:35:12.845  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{e10f51b com.google.android.googlequicksearchbox/10123} BLOCKED
+12-09 08:35:12.845  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{e10f51b com.google.android.googlequicksearchbox/10123} BLOCKED
+12-09 08:35:12.845  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{e7b21c1 com.google.android.documentsui/10092} BLOCKED
+12-09 08:35:12.845  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{abcd7ff com.google.android.youtube/10145} BLOCKED
+12-09 08:35:12.845  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{a5ce453 com.google.android.videos/10141} BLOCKED
+12-09 08:35:12.845  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{2d08dd7 com.google.android.gm/10133} BLOCKED
+12-09 08:35:12.845  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{aee0118 com.google.android.deskclock/10130} BLOCKED
+12-09 08:35:12.845  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{db89d6a com.google.android.calendar/10147} BLOCKED
+12-09 08:35:12.845  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{fc72169 com.google.android.apps.youtube.music/10140} BLOCKED
+12-09 08:35:12.845  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{d8122a8 com.google.android.apps.photos/10135} BLOCKED
+12-09 08:35:12.845  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{16aaada com.google.android.apps.messaging/10146} BLOCKED
+12-09 08:35:12.845  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{498499d com.google.android.apps.maps/10138} BLOCKED
+12-09 08:35:12.845  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{5fc1c63 com.google.android.apps.docs/10139} BLOCKED
+12-09 08:35:12.845  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{dceb4db com.android.dialer/10121} BLOCKED
+12-09 08:35:12.845  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{22b40f5 com.android.contacts/10120} BLOCKED
+12-09 08:35:12.845  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{b4d09ea com.android.chrome/10131} BLOCKED
+12-09 08:35:12.845  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{cb37e8a com.android.camera2/10134} BLOCKED
+12-09 08:35:12.847  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{e10f51b com.google.android.googlequicksearchbox/10123} BLOCKED
+12-09 08:35:12.847  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{e10f51b com.google.android.googlequicksearchbox/10123} BLOCKED
+12-09 08:35:12.847  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{e7b21c1 com.google.android.documentsui/10092} BLOCKED
+12-09 08:35:12.848  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{abcd7ff com.google.android.youtube/10145} BLOCKED
+12-09 08:35:12.848  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{a5ce453 com.google.android.videos/10141} BLOCKED
+12-09 08:35:12.848  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{2d08dd7 com.google.android.gm/10133} BLOCKED
+12-09 08:35:12.848  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{aee0118 com.google.android.deskclock/10130} BLOCKED
+12-09 08:35:12.848  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{db89d6a com.google.android.calendar/10147} BLOCKED
+12-09 08:35:12.848  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{fc72169 com.google.android.apps.youtube.music/10140} BLOCKED
+12-09 08:35:12.848  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{d8122a8 com.google.android.apps.photos/10135} BLOCKED
+12-09 08:35:12.848  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{16aaada com.google.android.apps.messaging/10146} BLOCKED
+12-09 08:35:12.848  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{498499d com.google.android.apps.maps/10138} BLOCKED
+12-09 08:35:12.848  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{5fc1c63 com.google.android.apps.docs/10139} BLOCKED
+12-09 08:35:12.848  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{dceb4db com.android.dialer/10121} BLOCKED
+12-09 08:35:12.848  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{22b40f5 com.android.contacts/10120} BLOCKED
+12-09 08:35:12.848  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{b4d09ea com.android.chrome/10131} BLOCKED
+12-09 08:35:12.848  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{cb37e8a com.android.camera2/10134} BLOCKED
+12-09 08:35:12.850  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{e10f51b com.google.android.googlequicksearchbox/10123} BLOCKED
+12-09 08:35:12.850  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{e10f51b com.google.android.googlequicksearchbox/10123} BLOCKED
+12-09 08:35:12.850  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{e7b21c1 com.google.android.documentsui/10092} BLOCKED
+12-09 08:35:12.850  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{abcd7ff com.google.android.youtube/10145} BLOCKED
+12-09 08:35:12.850  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{a5ce453 com.google.android.videos/10141} BLOCKED
+12-09 08:35:12.850  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{2d08dd7 com.google.android.gm/10133} BLOCKED
+12-09 08:35:12.850  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{aee0118 com.google.android.deskclock/10130} BLOCKED
+12-09 08:35:12.850  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{db89d6a com.google.android.calendar/10147} BLOCKED
+12-09 08:35:12.850  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{fc72169 com.google.android.apps.youtube.music/10140} BLOCKED
+12-09 08:35:12.850  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{d8122a8 com.google.android.apps.photos/10135} BLOCKED
+12-09 08:35:12.850  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{16aaada com.google.android.apps.messaging/10146} BLOCKED
+12-09 08:35:12.850  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{498499d com.google.android.apps.maps/10138} BLOCKED
+12-09 08:35:12.850  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{5fc1c63 com.google.android.apps.docs/10139} BLOCKED
+12-09 08:35:12.850  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{dceb4db com.android.dialer/10121} BLOCKED
+12-09 08:35:12.850  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{22b40f5 com.android.contacts/10120} BLOCKED
+12-09 08:35:12.850  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{b4d09ea com.android.chrome/10131} BLOCKED
+12-09 08:35:12.850  3285  6179 I AppsFilter: interaction: PackageSetting{c49e77a cl.rodrigo.autolauncher/10167} -> PackageSetting{cb37e8a com.android.camera2/10134} BLOCKED
+12-09 08:35:14.033  8151  8151 I TetheringManager: registerTetheringEventCallback:cl.rodrigo.autolauncher
+12-09 08:35:14.238  3285  3285 D NotificationService: 0|cl.rodrigo.autolauncher|1|null|10167: granting content://settings/system/notification_sound
+12-09 08:35:14.239  3285  3285 D NotificationService: 0|cl.rodrigo.autolauncher|1|null|10167: granting content://settings/system/notification_sound
+12-09 08:35:14.244  3466  3466 D InterruptionStateProvider: No bubble up: not allowed to bubble: 0|cl.rodrigo.autolauncher|1|null|10167
+12-09 08:35:14.244  3466  3466 D InterruptionStateProvider: No heads up: unimportant notification: 0|cl.rodrigo.autolauncher|1|null|10167
+12-09 08:35:14.733  3285  3310 D ArtManagerInternalImpl: /data/misc/iorapd/cl.rodrigo.autolauncher/7/cl.rodrigo.autolauncher.MainActivity/compiled_traces/compiled_trace.pb doesn't exist
+12-09 08:35:14.733  3285  3310 I ActivityTaskManager: Displayed cl.rodrigo.autolauncher/.MainActivity: +2s218ms
+12-09 08:35:17.525   432  8147 I iorapd  : Perfetto TraceBuffer saved to file: /data/misc/iorapd/cl.rodrigo.autolauncher/7/cl.rodrigo.autolauncher.MainActivity/raw_traces/1796816117524849079.perfetto_trace.pb
+12-09 08:35:18.458  8151  8222 D ProfileInstaller: Installing profile for cl.rodrigo.autolauncher
+12-09 08:36:28.375  8255  8255 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-09 08:36:28.388  8255  8255 I AndroidRuntime: Using default boot image
+12-09 08:36:28.388  8255  8255 I AndroidRuntime: Leaving lock profiling enabled
+12-09 08:36:28.501  8255  8255 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-09 08:36:28.507  8255  8255 D AndroidRuntime: Shutting down VM
+12-09 08:36:31.065  8268  8268 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-09 08:36:31.105  8268  8268 I AndroidRuntime: Using default boot image
+12-09 08:36:31.105  8268  8268 I AndroidRuntime: Leaving lock profiling enabled
+12-09 08:36:31.242  8268  8268 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-09 08:36:31.256  8268  8268 D AndroidRuntime: Shutting down VM
