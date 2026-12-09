@@ -137,12 +137,18 @@ class VectorMapPanel(ctx: Context) : FrameLayout(ctx), MapUi {
 
     fun downloadNow() = OfflineMaps.downloadNow(context, lastLoc, currentStyle())
 
+    /** Colores "Mirage" (avenidas doradas, calles grises) sobre el estilo oscuro. */
+    var mirage = false
+        set(v) { if (field != v) { field = v; applyStyle() } }
+
     private fun applyStyle() {
         val m = map ?: return
         val url = if (dark) STYLE_DARK else STYLE_LIGHT
-        if (url == styleUrl) return
-        styleUrl = url
-        m.setStyle(Style.Builder().fromUri(url))
+        val key = if (dark && mirage) "$url#mirage" else url
+        if (key == styleUrl) return
+        styleUrl = key
+        if (dark && mirage) m.setStyle(Style.Builder().fromUri(url)) { st -> MirageMapStyle.apply(st) }
+        else m.setStyle(Style.Builder().fromUri(url))
     }
 
     override fun setDark(dark: Boolean) {

@@ -460,7 +460,7 @@ class MainActivity : Activity() {
             "Llamadas: aprender con una llamada de prueba",
             "Fondo: " + when (Prefs.theme(this)) { "light" -> "Gris claro"; "aurora" -> "Aurora"; "graphite" -> "Grafito"; "auto" -> "Automático (claro de día)"; else -> "Oscuro" },
             "Saludo: " + Greeter.text(this) + (if (Greeter.voice(this)) " · con voz" else " · sin voz"),
-            "Mapa: " + when (mapMode()) { "light" -> "Claro"; "dark" -> "Oscuro"; else -> "Automático (según el fondo)" } +
+            "Mapa: " + when (mapMode()) { "light" -> "Claro"; "dark" -> "Oscuro"; "mirage" -> "Mirage"; else -> "Automático (según el fondo)" } +
                 (if (mapEngine() == "vector") " · nuevo" else " · clásico"),
             "Limpiar caché (la app usa ${Cleaner.mb(Cleaner.usedBytes(this))})",
         )
@@ -512,18 +512,19 @@ class MainActivity : Activity() {
                 9 -> greetingMenu()
                 10 -> AlertDialog.Builder(this)
                     .setItems(arrayOf("Automático (claro u oscuro según el fondo)", "Siempre claro", "Siempre oscuro",
+                        "Estilo Mirage (calles grises y avenidas doradas)",
                         "Mapa nuevo (nombres de calles siempre derechos)", "Mapa clásico",
                         "Descarga automática de 20 km: " + (if (OfflineMaps.enabled(this)) "activada" else "desactivada"),
                         "Descargar ahora la zona actual (20 km)",
                         "Borrar mapas descargados")) { _, w ->
                         when (w) {
-                            0, 1, 2 -> setMapMode(listOf("auto", "light", "dark")[w])
-                            3 -> setMapEngine("vector")
-                            4 -> setMapEngine("classic")
-                            5 -> OfflineMaps.setEnabled(this, !OfflineMaps.enabled(this))
-                            6 -> (mapPanel as? VectorMapPanel)?.downloadNow()
+                            0, 1, 2, 3 -> setMapMode(listOf("auto", "light", "dark", "mirage")[w])
+                            4 -> setMapEngine("vector")
+                            5 -> setMapEngine("classic")
+                            6 -> OfflineMaps.setEnabled(this, !OfflineMaps.enabled(this))
+                            7 -> (mapPanel as? VectorMapPanel)?.downloadNow()
                                 ?: Toast.makeText(this, "Abre el mapa nuevo para descargar", Toast.LENGTH_SHORT).show()
-                            7 -> OfflineMaps.deleteAll(this)
+                            8 -> OfflineMaps.deleteAll(this)
                         }
                     }.show()
                 11 -> cleanCache()
@@ -673,9 +674,9 @@ class MainActivity : Activity() {
         val styleBtn = findViewById<ImageButton>(R.id.btnMapStyle)
         styleBtn?.setOnClickListener {
             // Recorre: automático → claro → oscuro
-            val next = when (mapMode()) { "auto" -> "light"; "light" -> "dark"; else -> "auto" }
+            val next = when (mapMode()) { "auto" -> "light"; "light" -> "dark"; "dark" -> "mirage"; else -> "auto" }
             setMapMode(next)
-            Toast.makeText(this, when (next) { "light" -> "Mapa claro"; "dark" -> "Mapa oscuro"; else -> "Mapa automático (según el fondo)" },
+            Toast.makeText(this, when (next) { "light" -> "Mapa claro"; "dark" -> "Mapa oscuro"; "mirage" -> "Mapa estilo Mirage"; else -> "Mapa automático (según el fondo)" },
                 Toast.LENGTH_SHORT).show()
         }
         fun apply() {
@@ -707,9 +708,9 @@ class MainActivity : Activity() {
     private fun setupNeonMap() {
         val box = findViewById<RoundRectFrame>(R.id.mapBox) ?: return
         findViewById<ImageButton>(R.id.btnMapStyle)?.setOnClickListener {
-            val next = when (mapMode()) { "auto" -> "light"; "light" -> "dark"; else -> "auto" }
+            val next = when (mapMode()) { "auto" -> "light"; "light" -> "dark"; "dark" -> "mirage"; else -> "auto" }
             setMapMode(next)
-            Toast.makeText(this, when (next) { "light" -> "Mapa claro"; "dark" -> "Mapa oscuro"; else -> "Mapa automático" },
+            Toast.makeText(this, when (next) { "light" -> "Mapa claro"; "dark" -> "Mapa oscuro"; "mirage" -> "Mapa estilo Mirage"; else -> "Mapa automático" },
                 Toast.LENGTH_SHORT).show()
         }
         fun apply() {
@@ -1144,9 +1145,15 @@ class MainActivity : Activity() {
     private var themeIsLight = false
     private fun mapMode(): String =
         getSharedPreferences("launcher", MODE_PRIVATE).getString("map_mode", "auto") ?: "auto"
+    /** Colores Mirage en el mapa: elegidos a mano, o automáticos en el diseño Mirage. */
+    private fun mapMirageNow(): Boolean = when (mapMode()) {
+        "mirage" -> true
+        "auto" -> mirage
+        else -> false
+    }
     private fun mapDarkNow(): Boolean = when (mapMode()) {
         "light" -> false
-        "dark" -> true
+        "dark", "mirage" -> true
         else -> !themeIsLight
     }
     /** Limpia caché y basura; cierra el mapa mientras tanto y lo vuelve a abrir. */
@@ -1169,7 +1176,7 @@ class MainActivity : Activity() {
     /** Mapa vectorial si la radio lo soporta; si falla, el clásico. */
     private fun createMap(): MapUi? {
         if (mapEngine() == "vector" && VectorMapPanel.supported(this)) {
-            try { return VectorMapPanel(this) } catch (e: Throwable) { Diag.add("MAPA vectorial falló: $e") }
+            try { return VectorMapPanel(this).apply { mirage = mapMirageNow() } } catch (e: Throwable) { Diag.add("MAPA vectorial falló: $e") }
         }
         return try { MapPanel(this) } catch (e: Throwable) { null }
     }
@@ -1186,6 +1193,7 @@ class MainActivity : Activity() {
 
     private fun setMapMode(m: String) {
         getSharedPreferences("launcher", MODE_PRIVATE).edit().putString("map_mode", m).apply()
+        (mapPanel as? VectorMapPanel)?.mirage = mapMirageNow()
         mapPanel?.setDark(mapDarkNow())
     }
 
