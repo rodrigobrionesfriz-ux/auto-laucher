@@ -57,10 +57,13 @@ shot() {  # $1 = nombre, $2 = espera
 
 home() { adb shell am start -n $PKG/.MainActivity; }
 
-prefs '<boolean name="cockpit" value="true" /><boolean name="modern" value="true" /><string name="theme">light</string>'
-home; shot 05_moderno_claro 70
-prefs '<boolean name="cockpit" value="true" /><boolean name="modern" value="true" /><string name="theme">dark</string>'
-home; shot 06_moderno_oscuro 70
+prefs '<boolean name="cockpit" value="true" /><boolean name="mirage" value="true" /><string name="theme">dark</string>'
+home; shot 10_mirage 75
+adb shell input tap 520 300
+sleep 2
+adb shell input tap 520 300
+shot 11_mirage_b 10
+
 kill $GPS 2>/dev/null
 adb logcat -d -b crash > $OUT/crash.txt
 adb logcat -d | grep -i -E 'maplibre|FATAL|AndroidRuntime|autolauncher' | tail -300 > $OUT/log.txt
