@@ -56,6 +56,7 @@ class MainActivity : Activity() {
     private var cockpit = false
     private var modern = false
     private var neon = false
+    private var mirage = false
     private lateinit var weatherTemp: TextView
     private lateinit var weatherDesc: TextView
     private lateinit var weatherPlace: TextView
@@ -101,13 +102,15 @@ class MainActivity : Activity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        neon = Prefs.neon(this)
-        modern = Prefs.modern(this) || neon
+        mirage = Prefs.mirage(this)
+        neon = Prefs.neon(this) && !mirage
+        modern = Prefs.modern(this) || neon || mirage
         cockpit = Prefs.cockpit(this) || modern
         Apps.cockpit = cockpit
         Greeter.speakOnStart(this)
         Icons.round = false
         setContentView(when {
+            mirage -> R.layout.activity_mirage
             neon -> R.layout.activity_neon
             modern -> R.layout.activity_modern
             cockpit -> R.layout.activity_cockpit
@@ -123,8 +126,9 @@ class MainActivity : Activity() {
         frame = findViewById(R.id.frame)
         if (modern) frame?.panels = false
         frame?.neon = neon
+        frame?.mirage = mirage
         findViewById<View>(R.id.btnMenu)?.setOnClickListener { settingsMenu() }
-        if (neon) setupNeonMap() else setupMap(gaugeView as? CockpitGauge)
+        if (neon || mirage) setupNeonMap() else setupMap(gaugeView as? CockpitGauge)
         if (cockpit) setupCallPanel()
         speedBar = findViewById(R.id.speedBar)
         vuBar = findViewById<LedBar>(R.id.vuBar)?.apply { vu = true }
@@ -327,6 +331,17 @@ class MainActivity : Activity() {
                 }
                 row.findViewById<View>(R.id.tileLabel).visibility = View.GONE
                 row.layoutParams = android.widget.LinearLayout.LayoutParams((58 * d).toInt(), -2)
+            } else if (mirage) {
+                // Mirage: fila horizontal de íconos con etiqueta, repartidos parejo
+                val d = resources.displayMetrics.density
+                row.findViewById<View>(R.id.tileIcon).layoutParams.apply {
+                    width = (40 * d).toInt(); height = (40 * d).toInt()
+                }
+                row.findViewById<TextView>(R.id.tileLabel).apply {
+                    textSize = 12f
+                    (layoutParams as? android.view.ViewGroup.MarginLayoutParams)?.topMargin = (2 * d).toInt()
+                }
+                row.layoutParams = android.widget.LinearLayout.LayoutParams(0, -2, 1f)
             } else if (modern) {
                 // Moderno: 3 filas completas dentro de la tarjeta (con etiqueta incluida)
                 val d = resources.displayMetrics.density
@@ -344,7 +359,7 @@ class MainActivity : Activity() {
         }
 
         dock.post { applyNight(force = true) }   // re-aplica el tema a las etiquetas nuevas
-        val iconPx = ((if (modern) 52 else if (cockpit) 66 else 58) * resources.displayMetrics.density).toInt()
+        val iconPx = ((if (mirage) 40 else if (modern) 52 else if (cockpit) 66 else 58) * resources.displayMetrics.density).toInt()
         fun appIcon(pkg: String?, iv: ImageView): Boolean {
             if (pkg == null || pkg == Apps.SETTINGS) return false
             return try {
@@ -437,7 +452,7 @@ class MainActivity : Activity() {
         val items = arrayOf(
             "Modo noche: $modeName",
             "Aviso de velocidad: ${Prefs.speedLimit(this)} km/h",
-            "Diseño: ${if (neon) "Neón" else if (modern) "Moderno" else if (cockpit) "Cockpit" else "Clásico"}",
+            "Diseño: ${if (mirage) "Mirage" else if (neon) "Neón" else if (modern) "Moderno" else if (cockpit) "Cockpit" else "Clásico"}",
             "Luces del vehículo",
             "Buscar actualización (tienes ${Updater.currentName(this)})",
             "Diagnóstico",
@@ -468,12 +483,14 @@ class MainActivity : Activity() {
                 }
                 2 -> AlertDialog.Builder(this)
                     .setItems(arrayOf("Clásico", "Cockpit", "Moderno (tarjetas flotantes y mapa)",
-                        "Neón (paneles inclinados con borde azul)")) { _, w ->
-                        val cur = if (neon) 3 else if (modern) 2 else if (cockpit) 1 else 0
+                        "Neón (paneles inclinados con borde azul)",
+                        "Mirage (tarjetas de vidrio sobre un atardecer)")) { _, w ->
+                        val cur = if (mirage) 4 else if (neon) 3 else if (modern) 2 else if (cockpit) 1 else 0
                         if (w != cur) {
                             Prefs.setCockpit(this, w >= 1)
                             Prefs.setModern(this, w == 2)
                             Prefs.setNeon(this, w == 3)
+                            Prefs.setMirage(this, w == 4)
                             recreate()
                         }
                     }.show()
@@ -600,7 +617,8 @@ class MainActivity : Activity() {
         callPanel = panel
         // Diseño Moderno: la llamada ocupa exactamente la columna izquierda, como una tarjeta más
         if (modern) {
-            val column = findViewById<View>(R.id.weatherBox)?.parent as? View
+            val column = if (mirage) findViewById<View>(R.id.mapBox)
+                else findViewById<View>(R.id.weatherBox)?.parent as? View
             column?.viewTreeObserver?.addOnGlobalLayoutListener {
                 val a = IntArray(2); val b = IntArray(2)
                 column.getLocationInWindow(a); root.getLocationInWindow(b)
@@ -945,12 +963,12 @@ class MainActivity : Activity() {
     /** Fondo claro u oscuro según la preferencia de tema (el modo "auto" sigue al sol). */
     private fun applyTheme(night: Boolean) {
         val theme = Prefs.theme(this)
-        val dayTheme = if (neon) false else when (theme) {
+        val dayTheme = if (neon || mirage) false else when (theme) {
             "light", "aurora" -> true
             "auto" -> !night
             else -> false
         }
-        val auroraF = !neon && theme == "aurora"
+        val auroraF = !neon && !mirage && theme == "aurora"
         frame?.aurora = auroraF
         frame?.graphite = theme == "graphite"
         frame?.day = dayTheme
@@ -964,8 +982,10 @@ class MainActivity : Activity() {
         if (!cockpit) return
 
         val cText = if (dayTheme) Color.parseColor("#22262B") else getColor(R.color.text)
-        val cDim = if (dayTheme) Color.parseColor("#566069") else getColor(R.color.text_dim)
-        val cAccent = if (dayTheme) Color.parseColor("#0C8F70") else getColor(R.color.accent)
+        val cDim = if (mirage) Color.parseColor("#E2D6E6")
+            else if (dayTheme) Color.parseColor("#566069") else getColor(R.color.text_dim)
+        val cAccent = if (mirage) Color.parseColor("#FFB15C")
+            else if (dayTheme) Color.parseColor("#0C8F70") else getColor(R.color.accent)
         val onBg = if (auroraF) Color.parseColor("#F4F6FA") else cText
         // En el diseño Moderno los controles van dentro de tarjetas: siguen el color de la tarjeta
         val tint = android.content.res.ColorStateList.valueOf(if (modern) cText else onBg)
@@ -999,7 +1019,7 @@ class MainActivity : Activity() {
             findViewById<View>(R.id.odoBox)
                 ?.setBackgroundResource(if (dayTheme) R.drawable.bg_odo_day else R.drawable.bg_odo)
         }
-        findViewById<android.widget.ProgressBar>(R.id.musicProgress)?.progressBackgroundTintList =
+        if (!mirage) findViewById<android.widget.ProgressBar>(R.id.musicProgress)?.progressBackgroundTintList =
             android.content.res.ColorStateList.valueOf(
                 if (dayTheme) Color.parseColor("#AEB3BA") else getColor(R.color.card_stroke))
         // Etiquetas de los accesos directos
@@ -1045,10 +1065,19 @@ class MainActivity : Activity() {
             dayTheme -> Color.parseColor("#FAFBFC")
             else -> Color.argb(236, 24, 26, 31)
         }
-        val stroke = if (dayTheme) Color.argb(36, 0, 0, 0) else Color.argb(34, 255, 255, 255)
+        val stroke = if (mirage) Color.argb(72, 255, 255, 255)
+            else if (dayTheme) Color.argb(36, 0, 0, 0) else Color.argb(34, 255, 255, 255)
         fun walk(v: View) {
             if (v.tag == "card") {
-                val shape = android.graphics.drawable.GradientDrawable().apply {
+                val shape = if (mirage) {
+                    // Vidrio: violeta translúcido, un poco más claro arriba, borde fino blanco
+                    android.graphics.drawable.GradientDrawable(
+                        android.graphics.drawable.GradientDrawable.Orientation.TOP_BOTTOM,
+                        intArrayOf(Color.argb(170, 88, 62, 104), Color.argb(158, 46, 30, 62))).apply {
+                        cornerRadius = 22f * d
+                        setStroke((1f * d).toInt().coerceAtLeast(1), stroke)
+                    }
+                } else android.graphics.drawable.GradientDrawable().apply {
                     cornerRadius = 20f * d
                     setColor(cardColor)
                     setStroke((1f * d).toInt().coerceAtLeast(1), stroke)
@@ -1074,6 +1103,12 @@ class MainActivity : Activity() {
         // Tarjeta del reloj (sigue el color de la tarjeta, no del fondo)
         findViewById<AnalogClockView>(R.id.analog)?.day = dayTheme
         spectrum?.day = dayTheme || auroraF
+        if (mirage) {
+            findViewById<android.widget.ProgressBar>(R.id.musicProgress)?.apply {
+                progressTintList = android.content.res.ColorStateList.valueOf(Color.parseColor("#FFB15C"))
+                progressBackgroundTintList = android.content.res.ColorStateList.valueOf(Color.argb(70, 255, 255, 255))
+            }
+        }
         updateModeButtons()
     }
 

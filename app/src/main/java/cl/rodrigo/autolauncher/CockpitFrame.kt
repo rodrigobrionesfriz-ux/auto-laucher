@@ -46,6 +46,55 @@ class CockpitFrame @JvmOverloads constructor(context: Context, attrs: AttributeS
     var neon = false
         set(v) { if (field != v) { field = v; if (width > 0) buildShaders(width.toFloat(), height.toFloat()); invalidate() } }
 
+    /** Fondo del diseño Mirage: atardecer violeta, magenta y naranjo con cerros. */
+    var mirage = false
+        set(v) { if (field != v) { field = v; if (width > 0) buildShaders(width.toFloat(), height.toFloat()); invalidate() } }
+
+    private fun buildMirageBg(w: Int, h: Int) {
+        if (w <= 0 || h <= 0) return
+        bgDay?.recycle()
+        val bmp = android.graphics.Bitmap.createBitmap(w, h, android.graphics.Bitmap.Config.ARGB_8888)
+        val c = Canvas(bmp); val wf = w.toFloat(); val hf = h.toFloat()
+        val p = Paint(Paint.ANTI_ALIAS_FLAG)
+        // Cielo: violeta oscuro arriba, magenta y naranjo hacia el horizonte
+        p.shader = LinearGradient(0f, 0f, 0f, hf,
+            intArrayOf(Color.parseColor("#1B1330"), Color.parseColor("#2E1A3F"), Color.parseColor("#5A2547"),
+                Color.parseColor("#9A3B45"), Color.parseColor("#C7613E")),
+            floatArrayOf(0f, 0.28f, 0.55f, 0.78f, 1f), Shader.TileMode.CLAMP)
+        c.drawRect(0f, 0f, wf, hf, p)
+        // Brillo del sol a la derecha, detrás de las tarjetas
+        p.shader = android.graphics.RadialGradient(wf * 0.72f, hf * 0.68f, hf * 0.75f,
+            intArrayOf(Color.argb(150, 255, 150, 80), Color.argb(60, 255, 110, 70), Color.TRANSPARENT),
+            floatArrayOf(0f, 0.45f, 1f), Shader.TileMode.CLAMP)
+        c.drawRect(0f, 0f, wf, hf, p)
+        // Toque frío arriba a la izquierda
+        p.shader = android.graphics.RadialGradient(wf * 0.1f, hf * 0.05f, hf * 0.7f,
+            Color.argb(70, 90, 70, 170), Color.TRANSPARENT, Shader.TileMode.CLAMP)
+        c.drawRect(0f, 0f, wf, hf, p)
+        p.shader = null
+        // Cerros lejanos y cercanos
+        fun hills(baseY: Float, amp: Float, color: Int, seed: Double) {
+            val path = Path()
+            path.moveTo(0f, hf)
+            var x = 0f
+            while (x <= wf) {
+                val u = x / wf
+                val y = baseY - amp * (0.55f * kotlin.math.sin(u * 5.3 + seed).toFloat() +
+                    0.30f * kotlin.math.sin(u * 11.7 + seed * 2).toFloat() + 0.15f * kotlin.math.sin(u * 23.0 + seed).toFloat())
+                path.lineTo(x, y)
+                x += 4f
+            }
+            path.lineTo(wf, hf); path.close()
+            p.color = color
+            c.drawPath(path, p)
+        }
+        hills(hf * 0.80f, hf * 0.07f, Color.argb(120, 70, 28, 58), 0.4)
+        hills(hf * 0.90f, hf * 0.06f, Color.argb(190, 38, 16, 40), 2.1)
+        bgDay = bmp
+        pSpot.shader = null
+        pSpot.color = Color.TRANSPARENT
+    }
+
     /** false = solo fondo, sin paneles hexagonales (diseño Moderno). */
     var panels = true
         set(v) { if (field != v) { field = v; invalidate() } }
@@ -117,6 +166,7 @@ class CockpitFrame @JvmOverloads constructor(context: Context, attrs: AttributeS
     }
 
     private fun buildShaders(w: Float, h: Float) {
+        if (mirage) { buildMirageBg(w.toInt(), h.toInt()); return }
         if (neon) { buildNeonBg(w.toInt(), h.toInt()); return }
         if (day) {
             pBg.shader = LinearGradient(0f, 0f, 0f, h,
@@ -262,7 +312,7 @@ class CockpitFrame @JvmOverloads constructor(context: Context, attrs: AttributeS
     override fun onDraw(canvas: Canvas) {
         val w = width.toFloat(); val h = height.toFloat()
         val bd = bgDay
-        if ((day || graphite || neon) && bd != null) canvas.drawBitmap(bd, 0f, 0f, null)
+        if ((day || graphite || neon || mirage) && bd != null) canvas.drawBitmap(bd, 0f, 0f, null)
         else canvas.drawRect(0f, 0f, w, h, pBg)
         canvas.drawRect(0f, 0f, w, h, pSpot)
         if (!panels) return

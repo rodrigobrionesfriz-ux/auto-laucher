@@ -35,6 +35,9 @@ object Prefs {
     fun neon(ctx: Context): Boolean = p(ctx).getBoolean("neon", false)
     fun setNeon(ctx: Context, v: Boolean) = p(ctx).edit().putBoolean("neon", v).apply()
     fun setModern(ctx: Context, v: Boolean) = p(ctx).edit().putBoolean("modern", v).apply()
+    /** Diseño Mirage: tarjetas de vidrio sobre un atardecer, mapa a la izquierda y barra de apps abajo. */
+    fun mirage(ctx: Context): Boolean = p(ctx).getBoolean("mirage", false)
+    fun setMirage(ctx: Context, v: Boolean) = p(ctx).edit().putBoolean("mirage", v).apply()
 
     fun logoText(ctx: Context, side: String): String = p(ctx).getString("logo_text_$side", "") ?: ""
     fun setLogoText(ctx: Context, side: String, v: String) = p(ctx).edit().putString("logo_text_$side", v).apply()
