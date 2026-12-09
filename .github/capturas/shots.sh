@@ -21,7 +21,7 @@ done
 adb shell cmd package set-home-activity $PKG/.MainActivity
 
 # GPS: ruta recta por Angol a ~60 km/h (32 nudos)
-LAT=-37.8030; LON=-72.7150
+LAT=-37.8000; LON=-72.7090
 ( for i in $(seq 1 3000); do
     LAT=$(echo "$LAT + 0.00015" | bc -l)
     adb emu geo fix $LON $LAT 80 9 32 >/dev/null 2>&1
@@ -58,7 +58,7 @@ shot() {  # $1 = nombre, $2 = espera
 home() { adb shell am start -n $PKG/.MainActivity; }
 
 prefs '<boolean name="cockpit" value="true" /><boolean name="mirage" value="true" /><string name="theme">dark</string>'
-home; shot 10_mirage 75
+home; shot 10_mirage 90
 adb shell input tap 520 300
 sleep 2
 adb shell input tap 520 300

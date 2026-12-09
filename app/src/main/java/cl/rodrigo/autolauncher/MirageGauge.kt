@@ -110,7 +110,7 @@ class MirageGauge @JvmOverloads constructor(ctx: Context, attrs: AttributeSet? =
         val over = shown > limit
         val near = shown > limit - 10
         big.typeface = tfBold
-        big.textSize = r * 0.50f
+        big.textSize = r * 0.42f
         big.color = when {
             over -> Color.parseColor("#FF6B5A")
             near -> Color.parseColor("#FFC266")
@@ -119,12 +119,13 @@ class MirageGauge @JvmOverloads constructor(ctx: Context, attrs: AttributeSet? =
         unit.typeface = tfMid
         unit.textSize = r * 0.14f
         unit.color = Color.argb(215, 255, 255, 255)
-        c.drawText("km/h", cx, cy - r * 0.22f, unit)
-        c.drawText(Math.round(shown).toString(), cx, cy + r * 0.26f, big)
+        c.drawText("km/h", cx, cy - r * 0.20f, unit)
+        c.drawText(Math.round(shown).toString(), cx, cy + r * 0.22f, big)
+        // Estado del GPS abajo, en la abertura del arco (lejos de los números)
         if (status.isNotBlank()) {
             unit.textSize = r * 0.10f
             unit.color = Color.argb(150, 255, 255, 255)
-            c.drawText(status, cx, cy + r * 0.52f, unit)
+            c.drawText(status, cx, cy + r * 0.86f, unit)
         }
     }
 }
