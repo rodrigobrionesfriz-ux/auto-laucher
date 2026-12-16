@@ -85,6 +85,15 @@ class CockpitGauge @JvmOverloads constructor(
                 invalidate()
             }
         }
+    /** Modo vidrio (diseño Mirage): cara, anillos y camino semitransparentes. */
+    var glass = false
+        set(v) {
+            if (field != v) {
+                field = v
+                if (width > 0) buildShaders(height.toFloat())
+                invalidate()
+            }
+        }
     private fun cText() = if (day) Color.parseColor("#23262B") else colText
     private fun cLabel() = if (day) Color.parseColor("#3A4046") else colLabel
     private fun cAccent() = if (day) Color.parseColor("#0C8F70") else colAccent
@@ -299,6 +308,14 @@ class CockpitGauge @JvmOverloads constructor(
             pInner.shader = RadialGradient(cx, cy - r * 0.2f, r * 0.75f,
                 intArrayOf(Color.parseColor("#EAEDF0"), Color.parseColor("#DDE0E5"), Color.parseColor("#CDD1D7")),
                 floatArrayOf(0f, 0.6f, 1f), Shader.TileMode.CLAMP)
+        } else if (glass) {
+            // Vidrio: el atardecer se ve a través de la cara del velocímetro
+            pFace.shader = RadialGradient(cx, cy, r,
+                intArrayOf(Color.argb(95, 30, 22, 40), Color.argb(120, 16, 12, 24), Color.argb(150, 8, 6, 14)),
+                floatArrayOf(0f, 0.7f, 1f), Shader.TileMode.CLAMP)
+            pInner.shader = RadialGradient(cx, cy - r * 0.2f, r * 0.75f,
+                intArrayOf(Color.argb(110, 70, 56, 84), Color.argb(95, 44, 34, 56), Color.argb(80, 26, 20, 36)),
+                floatArrayOf(0f, 0.6f, 1f), Shader.TileMode.CLAMP)
         } else {
             pFace.shader = RadialGradient(cx, cy, r,
                 intArrayOf(Color.parseColor("#1B1C1F"), Color.parseColor("#0B0B0C"), Color.parseColor("#000000")),
@@ -314,6 +331,8 @@ class CockpitGauge @JvmOverloads constructor(
         val vy = cy + r * 0.28f
         pRoad.shader = if (day) LinearGradient(0f, vy, 0f, h,
             Color.argb(0, 120, 124, 131), Color.argb(235, 118, 123, 130), Shader.TileMode.CLAMP)
+        else if (glass) LinearGradient(0f, vy, 0f, h,
+            Color.argb(0, 30, 22, 40), Color.argb(150, 24, 18, 32), Shader.TileMode.CLAMP)
         else LinearGradient(0f, vy, 0f, h,
             Color.argb(0, 30, 31, 34), Color.argb(242, 40, 42, 46), Shader.TileMode.CLAMP)
         pBeam.shader = LinearGradient(0f, h - r * 0.45f, 0f, vy,
@@ -428,7 +447,8 @@ class CockpitGauge @JvmOverloads constructor(
         // Franja de fondo azul marino: contrasta con la banda menta en ambos temas
         pCompBand.style = Paint.Style.STROKE
         pCompBand.strokeWidth = r * 0.098f
-        pCompBand.color = if (day) Color.parseColor("#2C3E55") else Color.parseColor("#1C2A3C")
+        pCompBand.color = if (day) Color.parseColor("#2C3E55")
+            else if (glass) Color.argb(150, 28, 42, 60) else Color.parseColor("#1C2A3C")
         canvas.drawCircle(cx, cy, r * 0.924f, pCompBand)
         // Filos de la franja
         pLine.color = Color.parseColor("#0E1826"); pLine.strokeWidth = 1.5f

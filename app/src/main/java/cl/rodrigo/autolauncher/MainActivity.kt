@@ -980,6 +980,7 @@ class MainActivity : Activity() {
         speedBar?.day = dayTheme && !auroraF
         vuBar?.day = dayTheme && !auroraF
         (gauge as? CockpitGauge)?.day = dayTheme
+        (gauge as? CockpitGauge)?.glass = mirage
         if (!cockpit) return
 
         val cText = if (dayTheme) Color.parseColor("#22262B") else getColor(R.color.text)
