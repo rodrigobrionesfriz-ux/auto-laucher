@@ -554,9 +554,11 @@ class CockpitGauge @JvmOverloads constructor(
         arcRect.set(cx - rb, cy - rb, cx + rb, cy + rb)
         pBand.strokeWidth = r * 0.15f
         pBand.color = colBand
+        if (glass) pBand.alpha = 165
         canvas.drawArc(arcRect, 135f, 270f, false, pBand)
         pBand.strokeWidth = r * 0.09f
         pBand.color = colBandHi
+        if (glass) pBand.alpha = 150
         canvas.drawArc(arcRect, 135f, 270f, false, pBand)
         // tramo recorrido: un poco más brillante
         val sw = 270f * shown / maxSpeed
